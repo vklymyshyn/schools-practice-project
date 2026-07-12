@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Directory of Government Secondary Schools in Uganda" />
+  <title>Government Secondary Schools of Uganda</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav container">
+      <a class="brand" href="#">Uganda Schools</a>
+      <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">🌙</button>
+    </nav>
+
+    <div class="hero-content container">
+      <p class="eyebrow">School directory</p>
+      <h1>Government Secondary Schools of Uganda</h1>
+      <p class="hero-text">
+        Search, filter and explore government secondary schools by district and EMIS code.
+      </p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="stats" aria-label="Statistics">
+      <article class="stat-card">
+        <span>Total schools</span>
+        <strong id="totalSchools">—</strong>
+      </article>
+      <article class="stat-card">
+        <span>Districts</span>
+        <strong id="totalDistricts">—</strong>
+      </article>
+      <article class="stat-card">
+        <span>Visible results</span>
+        <strong id="visibleResults">—</strong>
+      </article>
+    </section>
+
+    <section class="directory">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Directory</p>
+          <h2>Find a school</h2>
+        </div>
+        <button id="resetFilters" class="secondary-button" type="button">Reset filters</button>
+      </div>
+
+      <div class="filters">
+        <label class="field">
+          <span>Search</span>
+          <input id="searchInput" type="search" placeholder="School, district or EMIS code..." />
+        </label>
+
+        <label class="field">
+          <span>District</span>
+          <select id="districtFilter">
+            <option value="">All districts</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span>Sort</span>
+          <select id="sortSelect">
+            <option value="sn-asc">List order</option>
+            <option value="school-asc">School A–Z</option>
+            <option value="school-desc">School Z–A</option>
+            <option value="district-asc">District A–Z</option>
+            <option value="emis-asc">EMIS ascending</option>
+            <option value="emis-desc">EMIS descending</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>SN</th>
+              <th>School</th>
+              <th>District</th>
+              <th>EMIS Code</th>
+              <th>Student ID</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="schoolTableBody"></tbody>
+        </table>
+      </div>
+
+      <div id="emptyState" class="empty-state" hidden>
+        <h3>No schools found</h3>
+        <p>Try changing the search term or district filter.</p>
+      </div>
+
+      <div class="pagination">
+        <button id="prevPage" class="secondary-button" type="button">Previous</button>
+        <span id="pageInfo">Page 1</span>
+        <button id="nextPage" class="secondary-button" type="button">Next</button>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="schoolDialog">
+    <button id="closeDialog" class="dialog-close" type="button" aria-label="Close">×</button>
+    <p class="eyebrow">School details</p>
+    <h2 id="dialogSchoolName"></h2>
+    <dl class="details-grid">
+      <div><dt>District</dt><dd id="dialogDistrict"></dd></div>
+      <div><dt>EMIS Code</dt><dd id="dialogEmis"></dd></div>
+      <div><dt>Student ID</dt><dd id="dialogStudentId"></dd></div>
+      <div><dt>List number</dt><dd id="dialogSn"></dd></div>
+    </dl>
+  </dialog>
+
+  <footer>
+    <div class="container">
+      <p>Government Secondary Schools of Uganda — practice project.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

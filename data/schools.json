@@ -1,0 +1,7233 @@
+[
+  {
+    "sn": 1,
+    "school": "ABIM S.S",
+    "district": "ABIM",
+    "emisCode": "4527",
+    "studentId": ""
+  },
+  {
+    "sn": 2,
+    "school": "LOTUKE SEED S.S",
+    "district": "ABIM",
+    "emisCode": "188003",
+    "studentId": ""
+  },
+  {
+    "sn": 3,
+    "school": "MORULEM GIRLS' S.S",
+    "district": "ABIM",
+    "emisCode": "188000",
+    "studentId": ""
+  },
+  {
+    "sn": 4,
+    "school": "BIYAYA S.S.S",
+    "district": "ADJUMANI",
+    "emisCode": "11990",
+    "studentId": ""
+  },
+  {
+    "sn": 5,
+    "school": "ALERE S.S.S",
+    "district": "ADJUMANI",
+    "emisCode": "418011",
+    "studentId": ""
+  },
+  {
+    "sn": 6,
+    "school": "ADJUMANI S.S.S",
+    "district": "ADJUMANI",
+    "emisCode": "12016",
+    "studentId": ""
+  },
+  {
+    "sn": 7,
+    "school": "DZAIPI S.S",
+    "district": "ADJUMANI",
+    "emisCode": "12034",
+    "studentId": ""
+  },
+  {
+    "sn": 8,
+    "school": "OFUA S.S",
+    "district": "ADJUMANI",
+    "emisCode": "418002",
+    "studentId": ""
+  },
+  {
+    "sn": 9,
+    "school": "ST MARY ASSUMPTA S.S.S",
+    "district": "ADJUMANI",
+    "emisCode": "12058",
+    "studentId": ""
+  },
+  {
+    "sn": 10,
+    "school": "ADILANG SECONDARY SCHOOL",
+    "district": "AGAGO",
+    "emisCode": "4145",
+    "studentId": ""
+  },
+  {
+    "sn": 11,
+    "school": "PATONGO S.S",
+    "district": "AGAGO",
+    "emisCode": "4153",
+    "studentId": ""
+  },
+  {
+    "sn": 12,
+    "school": "ST CHARLES LWANGA",
+    "district": "AGAGO",
+    "emisCode": "4187",
+    "studentId": ""
+  },
+  {
+    "sn": 13,
+    "school": "LIRA PALWO S.S",
+    "district": "AGAGO",
+    "emisCode": "4221",
+    "studentId": ""
+  },
+  {
+    "sn": 14,
+    "school": "OMOT SECONDARY SCHOOL",
+    "district": "AGAGO",
+    "emisCode": "518015",
+    "studentId": ""
+  },
+  {
+    "sn": 15,
+    "school": "AKWANG S.S",
+    "district": "AGAGO",
+    "emisCode": "518013",
+    "studentId": ""
+  },
+  {
+    "sn": 16,
+    "school": "ST THERESA GIRLS SS",
+    "district": "ALEBTONG",
+    "emisCode": "4958",
+    "studentId": ""
+  },
+  {
+    "sn": 17,
+    "school": "OMORO SS",
+    "district": "ALEBTONG",
+    "emisCode": "5019",
+    "studentId": ""
+  },
+  {
+    "sn": 18,
+    "school": "AKII BUA COMP.SS",
+    "district": "ALEBTONG",
+    "emisCode": "208004",
+    "studentId": ""
+  },
+  {
+    "sn": 19,
+    "school": "FATIMA ALOI COMP.GIRLS SS",
+    "district": "ALEBTONG",
+    "emisCode": "208026",
+    "studentId": ""
+  },
+  {
+    "sn": 20,
+    "school": "ALOI SS",
+    "district": "ALEBTONG",
+    "emisCode": "4980",
+    "studentId": ""
+  },
+  {
+    "sn": 21,
+    "school": "APALA SS",
+    "district": "ALEBTONG",
+    "emisCode": "5013",
+    "studentId": ""
+  },
+  {
+    "sn": 22,
+    "school": "AGWINGIRI GIRL'S SCHOOL",
+    "district": "AMOLATAR",
+    "emisCode": "4908",
+    "studentId": ""
+  },
+  {
+    "sn": 23,
+    "school": "AMOLATAR SS",
+    "district": "AMOLATAR",
+    "emisCode": "4911",
+    "studentId": ""
+  },
+  {
+    "sn": 24,
+    "school": "ALEMERE COMPREHENSIVE SS",
+    "district": "AMOLATAR",
+    "emisCode": "208023",
+    "studentId": ""
+  },
+  {
+    "sn": 25,
+    "school": "APUTI SS",
+    "district": "AMOLATAR",
+    "emisCode": "4888",
+    "studentId": ""
+  },
+  {
+    "sn": 26,
+    "school": "AWELO SS",
+    "district": "AMOLATAR",
+    "emisCode": "4897",
+    "studentId": ""
+  },
+  {
+    "sn": 27,
+    "school": "NAMASALE SEED SS",
+    "district": "AMOLATAR",
+    "emisCode": "690000",
+    "studentId": ""
+  },
+  {
+    "sn": 28,
+    "school": "POKOT SS",
+    "district": "AMUDAT",
+    "emisCode": "268000",
+    "studentId": ""
+  },
+  {
+    "sn": 29,
+    "school": "ST PAUL ABARILELA SS",
+    "district": "AMURIA",
+    "emisCode": "660000",
+    "studentId": ""
+  },
+  {
+    "sn": 30,
+    "school": "AMURIA SS",
+    "district": "AMURIA",
+    "emisCode": "12423",
+    "studentId": ""
+  },
+  {
+    "sn": 31,
+    "school": "MORUNGATUNY SSS",
+    "district": "AMURIA",
+    "emisCode": "660001",
+    "studentId": ""
+  },
+  {
+    "sn": 32,
+    "school": "ORUNGO HIGH SCHOOL",
+    "district": "AMURIA",
+    "emisCode": "12432",
+    "studentId": ""
+  },
+  {
+    "sn": 33,
+    "school": "ST PETERS SS AMURIA",
+    "district": "AMURIA",
+    "emisCode": "12456",
+    "studentId": ""
+  },
+  {
+    "sn": 34,
+    "school": "JOHN ELURU MEM SS",
+    "district": "AMURIA",
+    "emisCode": "448017",
+    "studentId": ""
+  },
+  {
+    "sn": 35,
+    "school": "ST FRANCIS ACUMET",
+    "district": "AMURIA",
+    "emisCode": "12473",
+    "studentId": ""
+  },
+  {
+    "sn": 36,
+    "school": "LABIRA GIRLS SS",
+    "district": "AMURIA",
+    "emisCode": "12488",
+    "studentId": ""
+  },
+  {
+    "sn": 37,
+    "school": "LWANI MEMORIAL COLLEGE",
+    "district": "AMURU",
+    "emisCode": "68006",
+    "studentId": ""
+  },
+  {
+    "sn": 38,
+    "school": "KEYO SS",
+    "district": "AMURU",
+    "emisCode": "1432",
+    "studentId": ""
+  },
+  {
+    "sn": 39,
+    "school": "ST MARY'S COLLEGE LACOR",
+    "district": "AMURU",
+    "emisCode": "1430",
+    "studentId": ""
+  },
+  {
+    "sn": 40,
+    "school": "PABBO SS",
+    "district": "AMURU",
+    "emisCode": "1437",
+    "studentId": ""
+  },
+  {
+    "sn": 41,
+    "school": "ADUKU S.S",
+    "district": "APAC",
+    "emisCode": "74",
+    "studentId": ""
+  },
+  {
+    "sn": 42,
+    "school": "IKWERA GIRLS S.S",
+    "district": "APAC",
+    "emisCode": "82",
+    "studentId": ""
+  },
+  {
+    "sn": 43,
+    "school": "CHAWENTE S.S",
+    "district": "APAC",
+    "emisCode": "92",
+    "studentId": ""
+  },
+  {
+    "sn": 44,
+    "school": "INOMO S.S",
+    "district": "APAC",
+    "emisCode": "101",
+    "studentId": ""
+  },
+  {
+    "sn": 45,
+    "school": "NAMBIASO AGRO S.S",
+    "district": "APAC",
+    "emisCode": "106",
+    "studentId": ""
+  },
+  {
+    "sn": 46,
+    "school": "AKOKORO S.S",
+    "district": "APAC",
+    "emisCode": "121",
+    "studentId": ""
+  },
+  {
+    "sn": 47,
+    "school": "APAC S.S",
+    "district": "APAC",
+    "emisCode": "148",
+    "studentId": ""
+  },
+  {
+    "sn": 48,
+    "school": "CHEGERE S.S",
+    "district": "APAC",
+    "emisCode": "156",
+    "studentId": ""
+  },
+  {
+    "sn": 49,
+    "school": "IBUJE S.S",
+    "district": "APAC",
+    "emisCode": "176",
+    "studentId": ""
+  },
+  {
+    "sn": 50,
+    "school": "ADUMI SS",
+    "district": "ARUA",
+    "emisCode": "388",
+    "studentId": ""
+  },
+  {
+    "sn": 51,
+    "school": "ST JOSEPH OMBACI",
+    "district": "ARUA",
+    "emisCode": "19373",
+    "studentId": ""
+  },
+  {
+    "sn": 52,
+    "school": "MICU SS",
+    "district": "ARUA",
+    "emisCode": "407",
+    "studentId": ""
+  },
+  {
+    "sn": 53,
+    "school": "MVARA S.S",
+    "district": "ARUA",
+    "emisCode": "19363",
+    "studentId": ""
+  },
+  {
+    "sn": 54,
+    "school": "MUNI GIRLS",
+    "district": "ARUA",
+    "emisCode": "421",
+    "studentId": ""
+  },
+  {
+    "sn": 55,
+    "school": "EDIOFE GIRLS",
+    "district": "ARUA",
+    "emisCode": "440",
+    "studentId": ""
+  },
+  {
+    "sn": 56,
+    "school": "AWARA COLLEGE ETORI",
+    "district": "ARUA",
+    "emisCode": "439",
+    "studentId": ""
+  },
+  {
+    "sn": 57,
+    "school": "OFFAKA SS",
+    "district": "ARUA",
+    "emisCode": "499",
+    "studentId": ""
+  },
+  {
+    "sn": 58,
+    "school": "OGOKO SEED SECONDARY SCHOOL",
+    "district": "ARUA",
+    "emisCode": "38017",
+    "studentId": ""
+  },
+  {
+    "sn": 59,
+    "school": "OKOLLO S.S",
+    "district": "ARUA",
+    "emisCode": "533",
+    "studentId": ""
+  },
+  {
+    "sn": 60,
+    "school": "RHINO CAMP SS",
+    "district": "ARUA",
+    "emisCode": "543",
+    "studentId": ""
+  },
+  {
+    "sn": 61,
+    "school": "ULEPPI SECONDARY SCHOOL",
+    "district": "ARUA",
+    "emisCode": "538",
+    "studentId": ""
+  },
+  {
+    "sn": 62,
+    "school": "ARIPEA S.S",
+    "district": "ARUA",
+    "emisCode": "631",
+    "studentId": ""
+  },
+  {
+    "sn": 63,
+    "school": "ARIA S.S",
+    "district": "ARUA",
+    "emisCode": "642",
+    "studentId": ""
+  },
+  {
+    "sn": 64,
+    "school": "ORIAJINI S.S",
+    "district": "ARUA",
+    "emisCode": "653",
+    "studentId": ""
+  },
+  {
+    "sn": 65,
+    "school": "OMBATINI S.S.S",
+    "district": "ARUA",
+    "emisCode": "657",
+    "studentId": ""
+  },
+  {
+    "sn": 66,
+    "school": "OTUMBARI",
+    "district": "ARUA",
+    "emisCode": "677",
+    "studentId": ""
+  },
+  {
+    "sn": 67,
+    "school": "MT WATI S.S",
+    "district": "ARUA",
+    "emisCode": "665",
+    "studentId": ""
+  },
+  {
+    "sn": 68,
+    "school": "MODERN SS OCOKO",
+    "district": "ARUA",
+    "emisCode": "38020",
+    "studentId": ""
+  },
+  {
+    "sn": 69,
+    "school": "ARIVU SS",
+    "district": "ARUA",
+    "emisCode": "701",
+    "studentId": ""
+  },
+  {
+    "sn": 70,
+    "school": "BONDO ARMY SS",
+    "district": "ARUA",
+    "emisCode": "38068",
+    "studentId": ""
+  },
+  {
+    "sn": 71,
+    "school": "LOGIRI GIRLS' SS",
+    "district": "ARUA",
+    "emisCode": "724",
+    "studentId": ""
+  },
+  {
+    "sn": 72,
+    "school": "ANYAVU S.S",
+    "district": "ARUA",
+    "emisCode": "712",
+    "studentId": ""
+  },
+  {
+    "sn": 73,
+    "school": "VURRA SS",
+    "district": "ARUA",
+    "emisCode": "733",
+    "studentId": ""
+  },
+  {
+    "sn": 74,
+    "school": "ARUA PUBLIC SS",
+    "district": "ARUA MC",
+    "emisCode": "372",
+    "studentId": ""
+  },
+  {
+    "sn": 75,
+    "school": "ARUA SS",
+    "district": "ARUA MC",
+    "emisCode": "381",
+    "studentId": ""
+  },
+  {
+    "sn": 76,
+    "school": "BUGWERE HIGH",
+    "district": "BUDAKA",
+    "emisCode": "11547",
+    "studentId": ""
+  },
+  {
+    "sn": 77,
+    "school": "KADERUNA S.S",
+    "district": "BUDAKA",
+    "emisCode": "11575",
+    "studentId": ""
+  },
+  {
+    "sn": 78,
+    "school": "KAMERUKA SEED SECONDARY SCHOOL",
+    "district": "BUDAKA",
+    "emisCode": "850051",
+    "studentId": ""
+  },
+  {
+    "sn": 79,
+    "school": "KAMONKOLI COLLEGE",
+    "district": "BUDAKA",
+    "emisCode": "22136",
+    "studentId": ""
+  },
+  {
+    "sn": 80,
+    "school": "LYAMA S.S",
+    "district": "BUDAKA",
+    "emisCode": "398034",
+    "studentId": ""
+  },
+  {
+    "sn": 81,
+    "school": "NABOA S.S.S",
+    "district": "BUDAKA",
+    "emisCode": "11603",
+    "studentId": ""
+  },
+  {
+    "sn": 82,
+    "school": "IKI IKI S.S",
+    "district": "BUDAKA",
+    "emisCode": "11560",
+    "studentId": ""
+  },
+  {
+    "sn": 83,
+    "school": "SHITUMI SEED S.S",
+    "district": "BUDUDA",
+    "emisCode": "740000",
+    "studentId": ""
+  },
+  {
+    "sn": 84,
+    "school": "BUDUDA S.S",
+    "district": "BUDUDA",
+    "emisCode": "6534",
+    "studentId": ""
+  },
+  {
+    "sn": 85,
+    "school": "GATE OF HOPE S.S",
+    "district": "BUDUDA",
+    "emisCode": "248050",
+    "studentId": ""
+  },
+  {
+    "sn": 86,
+    "school": "BUKALASI S.S",
+    "district": "BUDUDA",
+    "emisCode": "740001",
+    "studentId": ""
+  },
+  {
+    "sn": 87,
+    "school": "BULUCHEKE S.S",
+    "district": "BUDUDA",
+    "emisCode": "6553",
+    "studentId": ""
+  },
+  {
+    "sn": 88,
+    "school": "BUMAYOKA SEED SS",
+    "district": "BUDUDA",
+    "emisCode": "",
+    "studentId": ""
+  },
+  {
+    "sn": 89,
+    "school": "BUSHIKA S.S",
+    "district": "BUDUDA",
+    "emisCode": "680000",
+    "studentId": ""
+  },
+  {
+    "sn": 90,
+    "school": "BUKOOLI COLLEGE",
+    "district": "BUGIRI",
+    "emisCode": "12101",
+    "studentId": ""
+  },
+  {
+    "sn": 91,
+    "school": "NAMASERE HS",
+    "district": "BUGIRI",
+    "emisCode": "12116",
+    "studentId": ""
+  },
+  {
+    "sn": 92,
+    "school": "BUWUNGA S.S",
+    "district": "BUGIRI",
+    "emisCode": "12144",
+    "studentId": ""
+  },
+  {
+    "sn": 93,
+    "school": "ST STEPHEN BUGIRI S.S",
+    "district": "BUGIRI",
+    "emisCode": "428001",
+    "studentId": ""
+  },
+  {
+    "sn": 94,
+    "school": "NAMINYAGWE MUSLIM S.S",
+    "district": "BUGIRI",
+    "emisCode": "12187",
+    "studentId": ""
+  },
+  {
+    "sn": 95,
+    "school": "MUTERERE S.S",
+    "district": "BUGIRI",
+    "emisCode": "12223",
+    "studentId": ""
+  },
+  {
+    "sn": 96,
+    "school": "NALUBAALE S.S NANKOMA",
+    "district": "BUGIRI",
+    "emisCode": "12245",
+    "studentId": ""
+  },
+  {
+    "sn": 97,
+    "school": "BIHANGA S.S",
+    "district": "BUHWEJU",
+    "emisCode": "58013",
+    "studentId": ""
+  },
+  {
+    "sn": 98,
+    "school": "NYAKITOKO S.S",
+    "district": "BUHWEJU",
+    "emisCode": "853",
+    "studentId": ""
+  },
+  {
+    "sn": 99,
+    "school": "KARUNGU S.S",
+    "district": "BUHWEJU",
+    "emisCode": "58001",
+    "studentId": ""
+  },
+  {
+    "sn": 100,
+    "school": "BUTARE S.S",
+    "district": "BUHWEJU",
+    "emisCode": "877",
+    "studentId": ""
+  },
+  {
+    "sn": 101,
+    "school": "LWERU S.S",
+    "district": "BUIKWE",
+    "emisCode": "308071",
+    "studentId": ""
+  },
+  {
+    "sn": 102,
+    "school": "3 RS S.S",
+    "district": "BUIKWE",
+    "emisCode": "8950",
+    "studentId": ""
+  },
+  {
+    "sn": 103,
+    "school": "SACRED HEART NAJJA S.S",
+    "district": "BUIKWE",
+    "emisCode": "308021",
+    "studentId": ""
+  },
+  {
+    "sn": 104,
+    "school": "NGOGWE BASKERVILLE S.S",
+    "district": "BUIKWE",
+    "emisCode": "308094",
+    "studentId": ""
+  },
+  {
+    "sn": 105,
+    "school": "NAMWEZI SS",
+    "district": "BUIKWE",
+    "emisCode": "9074",
+    "studentId": ""
+  },
+  {
+    "sn": 106,
+    "school": "ST PETERS NKOKONJERU",
+    "district": "BUIKWE",
+    "emisCode": "9167",
+    "studentId": ""
+  },
+  {
+    "sn": 107,
+    "school": "NYENGA S.S KIGUDU",
+    "district": "BUIKWE",
+    "emisCode": "9087",
+    "studentId": ""
+  },
+  {
+    "sn": 108,
+    "school": "VICTORIA SS SSI",
+    "district": "BUIKWE",
+    "emisCode": "9157",
+    "studentId": ""
+  },
+  {
+    "sn": 109,
+    "school": "BUKEDEA S.S",
+    "district": "BUKEDEA",
+    "emisCode": "4554",
+    "studentId": ""
+  },
+  {
+    "sn": 110,
+    "school": "ST THERESA SS OKUNGURO",
+    "district": "BUKEDEA",
+    "emisCode": "4553",
+    "studentId": ""
+  },
+  {
+    "sn": 111,
+    "school": "KONGUNGA HIGH SCHOOL",
+    "district": "BUKEDEA",
+    "emisCode": "4574",
+    "studentId": ""
+  },
+  {
+    "sn": 112,
+    "school": "KIDONGOLE SEED SS",
+    "district": "BUKEDEA",
+    "emisCode": "4581",
+    "studentId": ""
+  },
+  {
+    "sn": 113,
+    "school": "KOLIR COMPREHENSIVE SS",
+    "district": "BUKEDEA",
+    "emisCode": "4591",
+    "studentId": ""
+  },
+  {
+    "sn": 114,
+    "school": "ST PETER'S S.S KIGUMBA",
+    "district": "BUKOMANSIMBI",
+    "emisCode": "228044",
+    "studentId": ""
+  },
+  {
+    "sn": 115,
+    "school": "ST VICTOR'S KITAASA S.S.",
+    "district": "BUKOMANSIMBI",
+    "emisCode": "5493",
+    "studentId": ""
+  },
+  {
+    "sn": 116,
+    "school": "KIRYASAAKA SEC.",
+    "district": "BUKOMANSIMBI",
+    "emisCode": "5506",
+    "studentId": ""
+  },
+  {
+    "sn": 117,
+    "school": "MISANVU S.S",
+    "district": "BUKOMANSIMBI",
+    "emisCode": "5505",
+    "studentId": ""
+  },
+  {
+    "sn": 118,
+    "school": "MISANVUCOMPREHENSIVE S.S",
+    "district": "BUKOMANSIMBI",
+    "emisCode": "228063",
+    "studentId": ""
+  },
+  {
+    "sn": 119,
+    "school": "UGANDA MARTYRS S.S BUYOGA",
+    "district": "BUKOMANSIMBI",
+    "emisCode": "5513",
+    "studentId": ""
+  },
+  {
+    "sn": 120,
+    "school": "MBULIRE S.S",
+    "district": "BUKOMANSIMBI",
+    "emisCode": "5520",
+    "studentId": ""
+  },
+  {
+    "sn": 121,
+    "school": "AMANANG S.S",
+    "district": "BUKWO",
+    "emisCode": "3760",
+    "studentId": ""
+  },
+  {
+    "sn": 122,
+    "school": "ST JOSEPH'S S.S",
+    "district": "BUKWO",
+    "emisCode": "158001",
+    "studentId": ""
+  },
+  {
+    "sn": 123,
+    "school": "CHEPKWASTA S.S.S",
+    "district": "BUKWO",
+    "emisCode": "158000",
+    "studentId": ""
+  },
+  {
+    "sn": 124,
+    "school": "CHESOWER S.S",
+    "district": "BUKWO",
+    "emisCode": "3763",
+    "studentId": ""
+  },
+  {
+    "sn": 125,
+    "school": "KABEI SEED S.S",
+    "district": "BUKWO",
+    "emisCode": "3770",
+    "studentId": ""
+  },
+  {
+    "sn": 126,
+    "school": "KAPYOYON HIGH SCHOOL",
+    "district": "BUKWO",
+    "emisCode": "3777",
+    "studentId": ""
+  },
+  {
+    "sn": 127,
+    "school": "TUNYI SSS",
+    "district": "BULAMBULI",
+    "emisCode": "6358",
+    "studentId": ""
+  },
+  {
+    "sn": 128,
+    "school": "BULAAGO SSS",
+    "district": "BULAMBULI",
+    "emisCode": "6359",
+    "studentId": ""
+  },
+  {
+    "sn": 129,
+    "school": "BULUGANYA SS",
+    "district": "BULAMBULI",
+    "emisCode": "6335",
+    "studentId": ""
+  },
+  {
+    "sn": 130,
+    "school": "BUMASOBO SS",
+    "district": "BULAMBULI",
+    "emisCode": "",
+    "studentId": ""
+  },
+  {
+    "sn": 131,
+    "school": "BUGINYANYA COMPREHENSIVE SSS",
+    "district": "BULAMBULI",
+    "emisCode": "528001",
+    "studentId": ""
+  },
+  {
+    "sn": 132,
+    "school": "NABBONGO SS",
+    "district": "BULAMBULI",
+    "emisCode": "6364",
+    "studentId": ""
+  },
+  {
+    "sn": 133,
+    "school": "BIISO WAR MEMORIAL S.S",
+    "district": "BULIISA",
+    "emisCode": "",
+    "studentId": ""
+  },
+  {
+    "sn": 134,
+    "school": "BUTIABA SEED SECONDARY SCHOOL",
+    "district": "BULIISA",
+    "emisCode": "",
+    "studentId": ""
+  },
+  {
+    "sn": 135,
+    "school": "BUGUNGU S.S.S",
+    "district": "BULIISA",
+    "emisCode": "5915",
+    "studentId": ""
+  },
+  {
+    "sn": 136,
+    "school": "SEMULIKI HIGH SCHOOL",
+    "district": "BUNDIBUGYO",
+    "emisCode": "785",
+    "studentId": ""
+  },
+  {
+    "sn": 137,
+    "school": "BURAMBAGIRA S.S",
+    "district": "BUNDIBUGYO",
+    "emisCode": "801",
+    "studentId": ""
+  },
+  {
+    "sn": 138,
+    "school": "KAKUKA HILL S.S",
+    "district": "BUNDIBUGYO",
+    "emisCode": "811",
+    "studentId": ""
+  },
+  {
+    "sn": 139,
+    "school": "BUBANDI SEED S.S",
+    "district": "BUNDIBUGYO",
+    "emisCode": "48009",
+    "studentId": ""
+  },
+  {
+    "sn": 140,
+    "school": "BUBUKWANGA S.S",
+    "district": "BUNDIBUGYO",
+    "emisCode": "749",
+    "studentId": ""
+  },
+  {
+    "sn": 141,
+    "school": "BUMADU SEED SECONDARY SCHOOL",
+    "district": "BUNDIBUGYO",
+    "emisCode": "48012",
+    "studentId": ""
+  },
+  {
+    "sn": 142,
+    "school": "ST MARY'S SIMBYA S.S",
+    "district": "BUNDIBUGYO",
+    "emisCode": "773",
+    "studentId": ""
+  },
+  {
+    "sn": 143,
+    "school": "BUNDIKAHUNGU SEED SS",
+    "district": "BUNDIBUGYO",
+    "emisCode": "555520",
+    "studentId": ""
+  },
+  {
+    "sn": 144,
+    "school": "BWERANYANGI GIRLS S.S",
+    "district": "BUSHENYI",
+    "emisCode": "19558",
+    "studentId": ""
+  },
+  {
+    "sn": 145,
+    "school": "ST KAGWA BUSHENYI H.S",
+    "district": "BUSHENYI",
+    "emisCode": "19567",
+    "studentId": ""
+  },
+  {
+    "sn": 146,
+    "school": "NGANWA HIGH SCHOOL",
+    "district": "BUSHENYI",
+    "emisCode": "19673",
+    "studentId": ""
+  },
+  {
+    "sn": 147,
+    "school": "KAKANJU VOC. S.S",
+    "district": "BUSHENYI",
+    "emisCode": "58003",
+    "studentId": ""
+  },
+  {
+    "sn": 148,
+    "school": "KYABUGIMBI S.S",
+    "district": "BUSHENYI",
+    "emisCode": "1000",
+    "studentId": ""
+  },
+  {
+    "sn": 149,
+    "school": "KYAMUHUNGA S.S.S",
+    "district": "BUSHENYI",
+    "emisCode": "1019",
+    "studentId": ""
+  },
+  {
+    "sn": 150,
+    "school": "KYEIBAARE GIRLS SS",
+    "district": "BUSHENYI",
+    "emisCode": "19598",
+    "studentId": ""
+  },
+  {
+    "sn": 151,
+    "school": "KYEIZOOBA GIRLS S S S",
+    "district": "BUSHENYI",
+    "emisCode": "19630",
+    "studentId": ""
+  },
+  {
+    "sn": 152,
+    "school": "MWENGURA S.S",
+    "district": "BUSHENYI",
+    "emisCode": "58035",
+    "studentId": ""
+  },
+  {
+    "sn": 153,
+    "school": "BISHOP OGEZ H/S",
+    "district": "BUSHENYI",
+    "emisCode": "1065",
+    "studentId": ""
+  },
+  {
+    "sn": 154,
+    "school": "NYABUBARE S.S",
+    "district": "BUSHENYI",
+    "emisCode": "1080",
+    "studentId": ""
+  },
+  {
+    "sn": 155,
+    "school": "MASHERUKA GIRLS S S",
+    "district": "BUSHENYI",
+    "emisCode": "1248",
+    "studentId": ""
+  },
+  {
+    "sn": 156,
+    "school": "SACRED HEART MUSHANGA S S",
+    "district": "BUSHENYI",
+    "emisCode": "1226",
+    "studentId": ""
+  },
+  {
+    "sn": 157,
+    "school": "ISHAKA ADVENTIST COLLEGE",
+    "district": "BUSHENYI MC",
+    "emisCode": "966",
+    "studentId": ""
+  },
+  {
+    "sn": 158,
+    "school": "RUYONZA SCHOOL",
+    "district": "BUSHENYI MC",
+    "emisCode": "953",
+    "studentId": ""
+  },
+  {
+    "sn": 159,
+    "school": "BUHEHE S.S",
+    "district": "BUSIA",
+    "emisCode": "12283",
+    "studentId": ""
+  },
+  {
+    "sn": 160,
+    "school": "BUHOBE S.S",
+    "district": "BUSIA",
+    "emisCode": "12290",
+    "studentId": ""
+  },
+  {
+    "sn": 161,
+    "school": "BUWEMBE S.S",
+    "district": "BUSIA",
+    "emisCode": "12300",
+    "studentId": ""
+  },
+  {
+    "sn": 162,
+    "school": "BUSIIME SEED S.S",
+    "district": "BUSIA",
+    "emisCode": "438081",
+    "studentId": ""
+  },
+  {
+    "sn": 163,
+    "school": "RIVERSIDE HIGH SCHOOL",
+    "district": "BUSIA",
+    "emisCode": "438008",
+    "studentId": ""
+  },
+  {
+    "sn": 164,
+    "school": "KAYORO S.S",
+    "district": "BUSIA",
+    "emisCode": "12327",
+    "studentId": ""
+  },
+  {
+    "sn": 165,
+    "school": "DABANI GIRLS",
+    "district": "BUSIA",
+    "emisCode": "22351",
+    "studentId": ""
+  },
+  {
+    "sn": 166,
+    "school": "LUMINO H.S",
+    "district": "BUSIA",
+    "emisCode": "12348",
+    "studentId": ""
+  },
+  {
+    "sn": 167,
+    "school": "LUNYO HILL S.S",
+    "district": "BUSIA",
+    "emisCode": "12358",
+    "studentId": ""
+  },
+  {
+    "sn": 168,
+    "school": "MASABA COLLEGE BUSIA",
+    "district": "BUSIA",
+    "emisCode": "12372",
+    "studentId": ""
+  },
+  {
+    "sn": 169,
+    "school": "BUKALIKHA",
+    "district": "BUSIA",
+    "emisCode": "438007",
+    "studentId": ""
+  },
+  {
+    "sn": 170,
+    "school": "MASINYA S.S",
+    "district": "BUSIA",
+    "emisCode": "438003",
+    "studentId": ""
+  },
+  {
+    "sn": 171,
+    "school": "BUSIA S.S",
+    "district": "BUSIA MC",
+    "emisCode": "12310",
+    "studentId": ""
+  },
+  {
+    "sn": 172,
+    "school": "MULAGI GIRLS SS",
+    "district": "BUTALEJA",
+    "emisCode": "10770",
+    "studentId": ""
+  },
+  {
+    "sn": 173,
+    "school": "BUSABA SEED SS",
+    "district": "BUTALEJA",
+    "emisCode": "64000",
+    "studentId": ""
+  },
+  {
+    "sn": 174,
+    "school": "BUSABI SS",
+    "district": "BUTALEJA",
+    "emisCode": "10755",
+    "studentId": ""
+  },
+  {
+    "sn": 175,
+    "school": "MUGULU HS",
+    "district": "BUTALEJA",
+    "emisCode": "10779",
+    "studentId": ""
+  },
+  {
+    "sn": 176,
+    "school": "BUTALEJA SS",
+    "district": "BUTALEJA",
+    "emisCode": "10794",
+    "studentId": ""
+  },
+  {
+    "sn": 177,
+    "school": "KANGALABA",
+    "district": "BUTALEJA",
+    "emisCode": "10824",
+    "studentId": ""
+  },
+  {
+    "sn": 178,
+    "school": "BUKEDI COLL KACHONGA",
+    "district": "BUTALEJA",
+    "emisCode": "21910",
+    "studentId": ""
+  },
+  {
+    "sn": 179,
+    "school": "ST MARY'S SS KAPISA",
+    "district": "BUTALEJA",
+    "emisCode": "",
+    "studentId": ""
+  },
+  {
+    "sn": 180,
+    "school": "BUGALO COLLEGE BWIRVA",
+    "district": "BUTALEJA",
+    "emisCode": "10787",
+    "studentId": ""
+  },
+  {
+    "sn": 181,
+    "school": "HASAHYA SS",
+    "district": "BUTALEJA",
+    "emisCode": "10804",
+    "studentId": ""
+  },
+  {
+    "sn": 182,
+    "school": "BUSOLWE SS",
+    "district": "BUTALEJA",
+    "emisCode": "10778",
+    "studentId": ""
+  },
+  {
+    "sn": 183,
+    "school": "BUDDE S.S.S",
+    "district": "BUTAMBALA",
+    "emisCode": "7817",
+    "studentId": ""
+  },
+  {
+    "sn": 184,
+    "school": "BUTAWUKA MAGEZI NTAKE",
+    "district": "BUTAMBALA",
+    "emisCode": "7830",
+    "studentId": ""
+  },
+  {
+    "sn": 185,
+    "school": "LUKALU S.S",
+    "district": "BUTAMBALA",
+    "emisCode": "7840",
+    "studentId": ""
+  },
+  {
+    "sn": 186,
+    "school": "SAYIDINA ABUBAKER S.S",
+    "district": "BUTAMBALA",
+    "emisCode": "7845",
+    "studentId": ""
+  },
+  {
+    "sn": 187,
+    "school": "KAGGULWE S.S",
+    "district": "BUTAMBALA",
+    "emisCode": "7847",
+    "studentId": ""
+  },
+  {
+    "sn": 188,
+    "school": "KITAGOBWA S.S",
+    "district": "BUTAMBALA",
+    "emisCode": "7888",
+    "studentId": ""
+  },
+  {
+    "sn": 189,
+    "school": "BUVUMA COLLEGE",
+    "district": "BUVUMA",
+    "emisCode": "9175",
+    "studentId": ""
+  },
+  {
+    "sn": 190,
+    "school": "ST PETER'S NAMULIKYA",
+    "district": "BUYENDE",
+    "emisCode": "148000",
+    "studentId": ""
+  },
+  {
+    "sn": 191,
+    "school": "BUDIOPE SS",
+    "district": "BUYENDE",
+    "emisCode": "3456",
+    "studentId": ""
+  },
+  {
+    "sn": 192,
+    "school": "KIDERA SS",
+    "district": "BUYENDE",
+    "emisCode": "3491",
+    "studentId": ""
+  },
+  {
+    "sn": 193,
+    "school": "BALIGEYA MEM.SEED SCHOOL",
+    "district": "BUYENDE",
+    "emisCode": "148081",
+    "studentId": ""
+  },
+  {
+    "sn": 194,
+    "school": "AGWATA SS",
+    "district": "DOKOLO",
+    "emisCode": "4745",
+    "studentId": ""
+  },
+  {
+    "sn": 195,
+    "school": "BATA SECONDARY SCHOOL",
+    "district": "DOKOLO",
+    "emisCode": "4756",
+    "studentId": ""
+  },
+  {
+    "sn": 196,
+    "school": "ST JOHN BOSCO SS DOKOLO",
+    "district": "DOKOLO",
+    "emisCode": "4770",
+    "studentId": ""
+  },
+  {
+    "sn": 197,
+    "school": "KANGAI SS",
+    "district": "DOKOLO",
+    "emisCode": "4784",
+    "studentId": ""
+  },
+  {
+    "sn": 198,
+    "school": "KWERA SS",
+    "district": "DOKOLO",
+    "emisCode": "208006",
+    "studentId": ""
+  },
+  {
+    "sn": 199,
+    "school": "AIRFORCE SS",
+    "district": "ENTEBBE MC",
+    "emisCode": "288001",
+    "studentId": ""
+  },
+  {
+    "sn": 200,
+    "school": "ENTEBBE COMPREHENSIVE SS",
+    "district": "ENTEBBE MC",
+    "emisCode": "538007",
+    "studentId": ""
+  },
+  {
+    "sn": 201,
+    "school": "MPANGA S.S.",
+    "district": "FORT PORTAL MC",
+    "emisCode": "2802",
+    "studentId": ""
+  },
+  {
+    "sn": 202,
+    "school": "KAMENGO S.S",
+    "district": "FORT PORTAL MC",
+    "emisCode": "2804",
+    "studentId": ""
+  },
+  {
+    "sn": 203,
+    "school": "KITUMBA S.S.S",
+    "district": "FORT PORTAL MC",
+    "emisCode": "2799",
+    "studentId": ""
+  },
+  {
+    "sn": 204,
+    "school": "KAGOTE SEED",
+    "district": "FORT PORTAL MC",
+    "emisCode": "118047",
+    "studentId": ""
+  },
+  {
+    "sn": 205,
+    "school": "BUKANDULA MIXED S.S",
+    "district": "GOMBA",
+    "emisCode": "7894",
+    "studentId": ""
+  },
+  {
+    "sn": 206,
+    "school": "KABULASOKE SEC.SCH.",
+    "district": "GOMBA",
+    "emisCode": "7901",
+    "studentId": ""
+  },
+  {
+    "sn": 207,
+    "school": "KISOZI SEED SS",
+    "district": "GOMBA",
+    "emisCode": "",
+    "studentId": ""
+  },
+  {
+    "sn": 208,
+    "school": "KASAKA S.S",
+    "district": "GOMBA",
+    "emisCode": "7934",
+    "studentId": ""
+  },
+  {
+    "sn": 209,
+    "school": "ST LEONARD'S S.S",
+    "district": "GOMBA",
+    "emisCode": "7954",
+    "studentId": ""
+  },
+  {
+    "sn": 210,
+    "school": "MPENJA SEC.SCH.",
+    "district": "GOMBA",
+    "emisCode": "7965",
+    "studentId": ""
+  },
+  {
+    "sn": 211,
+    "school": "AWACH SS",
+    "district": "GULU",
+    "emisCode": "1336",
+    "studentId": ""
+  },
+  {
+    "sn": 212,
+    "school": "LUKOME SS",
+    "district": "GULU",
+    "emisCode": "1344",
+    "studentId": ""
+  },
+  {
+    "sn": 213,
+    "school": "PAICHO SS",
+    "district": "GULU",
+    "emisCode": "0",
+    "studentId": ""
+  },
+  {
+    "sn": 214,
+    "school": "SIR SAMUEL BAKER",
+    "district": "GULU",
+    "emisCode": "1361",
+    "studentId": ""
+  },
+  {
+    "sn": 215,
+    "school": "ST THOMAS MOORE SS MINAKULU",
+    "district": "GULU",
+    "emisCode": "1480",
+    "studentId": ""
+  },
+  {
+    "sn": 216,
+    "school": "ONONO MEMORIAL COLLEGE",
+    "district": "GULU",
+    "emisCode": "68007",
+    "studentId": ""
+  },
+  {
+    "sn": 217,
+    "school": "KORO SS",
+    "district": "GULU",
+    "emisCode": "68017",
+    "studentId": ""
+  },
+  {
+    "sn": 218,
+    "school": "LALOGI SEED SSS",
+    "district": "GULU",
+    "emisCode": "68030",
+    "studentId": ""
+  },
+  {
+    "sn": 219,
+    "school": "OPIT SSS",
+    "district": "GULU",
+    "emisCode": "1531",
+    "studentId": ""
+  },
+  {
+    "sn": 220,
+    "school": "AWERE SS",
+    "district": "GULU",
+    "emisCode": "1516",
+    "studentId": ""
+  },
+  {
+    "sn": 221,
+    "school": "KOCH ONGAKO SS",
+    "district": "GULU",
+    "emisCode": "68031",
+    "studentId": ""
+  },
+  {
+    "sn": 222,
+    "school": "GULU HS",
+    "district": "GULU MC",
+    "emisCode": "1384",
+    "studentId": ""
+  },
+  {
+    "sn": 223,
+    "school": "GULU ARMY SS",
+    "district": "GULU MC",
+    "emisCode": "68013",
+    "studentId": ""
+  },
+  {
+    "sn": 224,
+    "school": "SACRED HEART SS",
+    "district": "GULU MC",
+    "emisCode": "1376",
+    "studentId": ""
+  },
+  {
+    "sn": 225,
+    "school": "GULU SS",
+    "district": "GULU MC",
+    "emisCode": "1385",
+    "studentId": ""
+  },
+  {
+    "sn": 226,
+    "school": "ST JOSEPH LAYIBI",
+    "district": "GULU MC",
+    "emisCode": "1397",
+    "studentId": ""
+  },
+  {
+    "sn": 227,
+    "school": "BUSERUKA S.S",
+    "district": "HOIMA",
+    "emisCode": "78000",
+    "studentId": ""
+  },
+  {
+    "sn": 228,
+    "school": "DUHAGA S.S",
+    "district": "HOIMA",
+    "emisCode": "78007",
+    "studentId": ""
+  },
+  {
+    "sn": 229,
+    "school": "ST THOMAS MOORE SS KIGOROBYA",
+    "district": "HOIMA",
+    "emisCode": "78010",
+    "studentId": ""
+  },
+  {
+    "sn": 230,
+    "school": "SIR TITO WINYI",
+    "district": "HOIMA",
+    "emisCode": "484445",
+    "studentId": ""
+  },
+  {
+    "sn": 231,
+    "school": "KAKINDO SS",
+    "district": "HOIMA",
+    "emisCode": "78013",
+    "studentId": ""
+  },
+  {
+    "sn": 232,
+    "school": "MAKUUTU SEED SS",
+    "district": "IGANGA",
+    "emisCode": "",
+    "studentId": ""
+  },
+  {
+    "sn": 233,
+    "school": "BUKOYO S.S",
+    "district": "IGANGA",
+    "emisCode": "19811",
+    "studentId": ""
+  },
+  {
+    "sn": 234,
+    "school": "IGANGA S S",
+    "district": "IGANGA",
+    "emisCode": "19817",
+    "studentId": ""
+  },
+  {
+    "sn": 235,
+    "school": "IGANGA HIGH",
+    "district": "IGANGA",
+    "emisCode": "19824",
+    "studentId": ""
+  },
+  {
+    "sn": 236,
+    "school": "ITANDA S S",
+    "district": "IGANGA",
+    "emisCode": "2039",
+    "studentId": ""
+  },
+  {
+    "sn": 237,
+    "school": "NAKALAMA",
+    "district": "IGANGA",
+    "emisCode": "2062",
+    "studentId": ""
+  },
+  {
+    "sn": 238,
+    "school": "NAKIGO S S",
+    "district": "IGANGA",
+    "emisCode": "2072",
+    "studentId": ""
+  },
+  {
+    "sn": 239,
+    "school": "ST PAUL S S NASUTI",
+    "district": "IGANGA",
+    "emisCode": "2096",
+    "studentId": ""
+  },
+  {
+    "sn": 240,
+    "school": "KUGULU COLLEGE",
+    "district": "IGANGA",
+    "emisCode": "2105",
+    "studentId": ""
+  },
+  {
+    "sn": 241,
+    "school": "ENDIIZI HIGH SCH.",
+    "district": "ISINGIRO",
+    "emisCode": "258087",
+    "studentId": ""
+  },
+  {
+    "sn": 242,
+    "school": "KIGARAGARA VOC S.S",
+    "district": "ISINGIRO",
+    "emisCode": "258085",
+    "studentId": ""
+  },
+  {
+    "sn": 243,
+    "school": "KIHANDA S.S",
+    "district": "ISINGIRO",
+    "emisCode": "6660",
+    "studentId": ""
+  },
+  {
+    "sn": 244,
+    "school": "BUKANGA SEEDS.S",
+    "district": "ISINGIRO",
+    "emisCode": "258000",
+    "studentId": ""
+  },
+  {
+    "sn": 245,
+    "school": "NGARAMA S.S.S",
+    "district": "ISINGIRO",
+    "emisCode": "6654",
+    "studentId": ""
+  },
+  {
+    "sn": 246,
+    "school": "AISHA GIRLS",
+    "district": "ISINGIRO",
+    "emisCode": "6825",
+    "studentId": ""
+  },
+  {
+    "sn": 247,
+    "school": "BIRERE S.S",
+    "district": "ISINGIRO",
+    "emisCode": "6814",
+    "studentId": ""
+  },
+  {
+    "sn": 248,
+    "school": "ISINGIRO S.S",
+    "district": "ISINGIRO",
+    "emisCode": "6839",
+    "studentId": ""
+  },
+  {
+    "sn": 249,
+    "school": "KISYORO S.S",
+    "district": "ISINGIRO",
+    "emisCode": "6889",
+    "studentId": ""
+  },
+  {
+    "sn": 250,
+    "school": "ST JOHN RUSTYA S.S",
+    "district": "ISINGIRO",
+    "emisCode": "6824",
+    "studentId": ""
+  },
+  {
+    "sn": 251,
+    "school": "KYEZIMBIRE S.S",
+    "district": "ISINGIRO",
+    "emisCode": "6859",
+    "studentId": ""
+  },
+  {
+    "sn": 252,
+    "school": "MASHA SEED SECONDARY SCHOOL",
+    "district": "ISINGIRO",
+    "emisCode": "590001",
+    "studentId": ""
+  },
+  {
+    "sn": 253,
+    "school": "NTUNGU S.S",
+    "district": "ISINGIRO",
+    "emisCode": "6869",
+    "studentId": ""
+  },
+  {
+    "sn": 254,
+    "school": "BUSEDDE COLLEGE BUGAYA",
+    "district": "JINJA",
+    "emisCode": "2238",
+    "studentId": ""
+  },
+  {
+    "sn": 255,
+    "school": "BUSEDDE SEED SS",
+    "district": "JINJA",
+    "emisCode": "98082",
+    "studentId": ""
+  },
+  {
+    "sn": 256,
+    "school": "JINJA S S S",
+    "district": "JINJA",
+    "emisCode": "2292",
+    "studentId": ""
+  },
+  {
+    "sn": 257,
+    "school": "MUJIBHANI MADVANI COLLEGE WAIRAKA",
+    "district": "JINJA",
+    "emisCode": "2259",
+    "studentId": ""
+  },
+  {
+    "sn": 258,
+    "school": "KAKIRA HIGH SCHOOL",
+    "district": "JINJA",
+    "emisCode": "2255",
+    "studentId": ""
+  },
+  {
+    "sn": 259,
+    "school": "KIIRA COLLEGE BUTIKI",
+    "district": "JINJA",
+    "emisCode": "19900",
+    "studentId": ""
+  },
+  {
+    "sn": 260,
+    "school": "ST JOHN'S SEN. SEC.SCH.WAKITAKA",
+    "district": "JINJA",
+    "emisCode": "2269",
+    "studentId": ""
+  },
+  {
+    "sn": 261,
+    "school": "WANYANGE GIRLS",
+    "district": "JINJA",
+    "emisCode": "19913",
+    "studentId": ""
+  },
+  {
+    "sn": 262,
+    "school": "ST STEPHEN S.S BUDONDO",
+    "district": "JINJA",
+    "emisCode": "98023",
+    "studentId": ""
+  },
+  {
+    "sn": 263,
+    "school": "LUBANI S.S",
+    "district": "JINJA",
+    "emisCode": "98015",
+    "studentId": ""
+  },
+  {
+    "sn": 264,
+    "school": "PILKINGTON COLLEGE MUGULUKA",
+    "district": "JINJA",
+    "emisCode": "98006",
+    "studentId": ""
+  },
+  {
+    "sn": 265,
+    "school": "ST GONZAGA SENIOR SECONDARY SCHOOL",
+    "district": "JINJA",
+    "emisCode": "80032",
+    "studentId": ""
+  },
+  {
+    "sn": 266,
+    "school": "PMM GIRLS' JINJA",
+    "district": "JINJA MC",
+    "emisCode": "19927",
+    "studentId": ""
+  },
+  {
+    "sn": 267,
+    "school": "BUSOGA COLLEGE MWIRI",
+    "district": "JINJA MC",
+    "emisCode": "484510",
+    "studentId": ""
+  },
+  {
+    "sn": 268,
+    "school": "JINJA COLLEGE",
+    "district": "JINJA MC",
+    "emisCode": "23049",
+    "studentId": ""
+  },
+  {
+    "sn": 269,
+    "school": "KAABONG S.S",
+    "district": "KAABONG",
+    "emisCode": "4494",
+    "studentId": ""
+  },
+  {
+    "sn": 270,
+    "school": "JUBILEE S.S KARENGA",
+    "district": "KAABONG",
+    "emisCode": "188002",
+    "studentId": ""
+  },
+  {
+    "sn": 271,
+    "school": "ST PAULS BUKINDA",
+    "district": "KABALE",
+    "emisCode": "19961",
+    "studentId": ""
+  },
+  {
+    "sn": 272,
+    "school": "KIGEZI COLLEGE BUTOBERE",
+    "district": "KABALE",
+    "emisCode": "2376",
+    "studentId": ""
+  },
+  {
+    "sn": 273,
+    "school": "KIGEZI HIGH",
+    "district": "KABALE",
+    "emisCode": "2384",
+    "studentId": ""
+  },
+  {
+    "sn": 274,
+    "school": "ST MARY'S COLLEGE RUSHOROZA",
+    "district": "KABALE",
+    "emisCode": "2395",
+    "studentId": ""
+  },
+  {
+    "sn": 275,
+    "school": "HORNBY H.S SCHOOL",
+    "district": "KABALE",
+    "emisCode": "2385",
+    "studentId": ""
+  },
+  {
+    "sn": 276,
+    "school": "ST MARIA GORRETE RUSHOROZA",
+    "district": "KABALE",
+    "emisCode": "2394",
+    "studentId": ""
+  },
+  {
+    "sn": 277,
+    "school": "RUBAYA S S",
+    "district": "KABALE",
+    "emisCode": "2507",
+    "studentId": ""
+  },
+  {
+    "sn": 278,
+    "school": "RWESASI SS",
+    "district": "KABALE",
+    "emisCode": "2441",
+    "studentId": ""
+  },
+  {
+    "sn": 279,
+    "school": "BURANGA SS",
+    "district": "KABALE",
+    "emisCode": "2447",
+    "studentId": ""
+  },
+  {
+    "sn": 280,
+    "school": "ST BARNABAS S S S KARUJANGA",
+    "district": "KABALE",
+    "emisCode": "2511",
+    "studentId": ""
+  },
+  {
+    "sn": 281,
+    "school": "KAMUGANGUZI JANAN LUWUM",
+    "district": "KABALE",
+    "emisCode": "2458",
+    "studentId": ""
+  },
+  {
+    "sn": 282,
+    "school": "LAKE BUNYONYI S S",
+    "district": "KABALE",
+    "emisCode": "2463",
+    "studentId": ""
+  },
+  {
+    "sn": 283,
+    "school": "KIGATA H S",
+    "district": "KABALE",
+    "emisCode": "2471",
+    "studentId": ""
+  },
+  {
+    "sn": 284,
+    "school": "ST FRANCIS COLL KYANAMIRA",
+    "district": "KABALE",
+    "emisCode": "2474",
+    "studentId": ""
+  },
+  {
+    "sn": 285,
+    "school": "KAMURONKO S.S",
+    "district": "KABALE",
+    "emisCode": "2483",
+    "studentId": ""
+  },
+  {
+    "sn": 286,
+    "school": "KAHONDO S.S",
+    "district": "KABALE",
+    "emisCode": "2498",
+    "studentId": ""
+  },
+  {
+    "sn": 287,
+    "school": "RUKORE H S",
+    "district": "KABALE",
+    "emisCode": "2516",
+    "studentId": ""
+  },
+  {
+    "sn": 288,
+    "school": "BUBAARE S S",
+    "district": "KABALE",
+    "emisCode": "2528",
+    "studentId": ""
+  },
+  {
+    "sn": 289,
+    "school": "ST THOMAS AQUINAS S S S KASHAKI",
+    "district": "KABALE",
+    "emisCode": "108013",
+    "studentId": ""
+  },
+  {
+    "sn": 290,
+    "school": "BUFUNDI COLLEGE KACEREERE",
+    "district": "KABALE",
+    "emisCode": "2554",
+    "studentId": ""
+  },
+  {
+    "sn": 291,
+    "school": "BUTANDA S S",
+    "district": "KABALE",
+    "emisCode": "108007",
+    "studentId": ""
+  },
+  {
+    "sn": 292,
+    "school": "ST AGATHA'S S S KAKORE",
+    "district": "KABALE",
+    "emisCode": "2575",
+    "studentId": ""
+  },
+  {
+    "sn": 293,
+    "school": "NYARUHANGA HIGH SCH",
+    "district": "KABALE",
+    "emisCode": "2605",
+    "studentId": ""
+  },
+  {
+    "sn": 294,
+    "school": "ST ANDREW'S S S RUBANDA",
+    "district": "KABALE",
+    "emisCode": "108011",
+    "studentId": ""
+  },
+  {
+    "sn": 295,
+    "school": "ST CHARLES LWANGA SS MUKO",
+    "district": "KABALE",
+    "emisCode": "108041",
+    "studentId": ""
+  },
+  {
+    "sn": 296,
+    "school": "BISHOP KIVENGERE GIRLS S MUYEBE",
+    "district": "KABALE",
+    "emisCode": "20048",
+    "studentId": ""
+  },
+  {
+    "sn": 297,
+    "school": "KAMWEZI HIGH SCHOOL",
+    "district": "KABALE",
+    "emisCode": "2651",
+    "studentId": ""
+  },
+  {
+    "sn": 298,
+    "school": "KYOGO SS",
+    "district": "KABALE",
+    "emisCode": "",
+    "studentId": ""
+  },
+  {
+    "sn": 299,
+    "school": "ST ALOYSIUS GIRLS S S S KITANGA",
+    "district": "KABALE",
+    "emisCode": "108044",
+    "studentId": ""
+  },
+  {
+    "sn": 300,
+    "school": "KANTARE S S",
+    "district": "KABALE",
+    "emisCode": "2675",
+    "studentId": ""
+  },
+  {
+    "sn": 301,
+    "school": "BUKINDA S S",
+    "district": "KABALE",
+    "emisCode": "2633",
+    "studentId": ""
+  },
+  {
+    "sn": 302,
+    "school": "KIHANGA S S",
+    "district": "KABALE",
+    "emisCode": "2688",
+    "studentId": ""
+  },
+  {
+    "sn": 303,
+    "school": "ST JOSEPHS MPARO S S",
+    "district": "KABALE",
+    "emisCode": "108042",
+    "studentId": ""
+  },
+  {
+    "sn": 304,
+    "school": "KABALE S.S",
+    "district": "KABALE MC",
+    "emisCode": "2386",
+    "studentId": ""
+  },
+  {
+    "sn": 305,
+    "school": "NDORWA S S S",
+    "district": "KABALE MC",
+    "emisCode": "2399",
+    "studentId": ""
+  },
+  {
+    "sn": 306,
+    "school": "BUHEESI S.S",
+    "district": "KABAROLE",
+    "emisCode": "118000",
+    "studentId": ""
+  },
+  {
+    "sn": 307,
+    "school": "KIBIITO S.S",
+    "district": "KABAROLE",
+    "emisCode": "118001",
+    "studentId": ""
+  },
+  {
+    "sn": 308,
+    "school": "MOTHERCARE SS",
+    "district": "KABAROLE",
+    "emisCode": "",
+    "studentId": ""
+  },
+  {
+    "sn": 309,
+    "school": "RUBONA S.S",
+    "district": "KABAROLE",
+    "emisCode": "118002",
+    "studentId": ""
+  },
+  {
+    "sn": 310,
+    "school": "RWIMI S.S.S",
+    "district": "KABAROLE",
+    "emisCode": "2741",
+    "studentId": ""
+  },
+  {
+    "sn": 311,
+    "school": "BUKUUKU COMMUNITY S.S",
+    "district": "KABAROLE",
+    "emisCode": "118047",
+    "studentId": ""
+  },
+  {
+    "sn": 312,
+    "school": "IBAALE S.S",
+    "district": "KABAROLE",
+    "emisCode": "118005",
+    "studentId": ""
+  },
+  {
+    "sn": 313,
+    "school": "RUSEKERE S.S",
+    "district": "KABAROLE",
+    "emisCode": "2762",
+    "studentId": ""
+  },
+  {
+    "sn": 314,
+    "school": "NYAKASURA SCHOOL",
+    "district": "KABAROLE",
+    "emisCode": "2748",
+    "studentId": ""
+  },
+  {
+    "sn": 315,
+    "school": "KAHINJU",
+    "district": "KABAROLE",
+    "emisCode": "118020",
+    "studentId": ""
+  },
+  {
+    "sn": 316,
+    "school": "KABOYO S.S.",
+    "district": "KABAROLE",
+    "emisCode": "2781",
+    "studentId": ""
+  },
+  {
+    "sn": 317,
+    "school": "RUTEETE S.S",
+    "district": "KABAROLE",
+    "emisCode": "2793",
+    "studentId": ""
+  },
+  {
+    "sn": 318,
+    "school": "ST LEO COLEEGE KYEGOBE",
+    "district": "KABAROLE",
+    "emisCode": "2806",
+    "studentId": ""
+  },
+  {
+    "sn": 319,
+    "school": "KYEBAMBE GIRLS",
+    "district": "KABAROLE",
+    "emisCode": "2816",
+    "studentId": ""
+  },
+  {
+    "sn": 320,
+    "school": "KABERAMAIDO SS",
+    "district": "KABERAMAIDO",
+    "emisCode": "10501",
+    "studentId": ""
+  },
+  {
+    "sn": 321,
+    "school": "KOBULUBULU SS",
+    "district": "KABERAMAIDO",
+    "emisCode": "550006",
+    "studentId": ""
+  },
+  {
+    "sn": 322,
+    "school": "ST PAUL SS OCHERO",
+    "district": "KABERAMAIDO",
+    "emisCode": "550001",
+    "studentId": ""
+  },
+  {
+    "sn": 323,
+    "school": "ANYARA SS",
+    "district": "KABERAMAIDO",
+    "emisCode": "348000",
+    "studentId": ""
+  },
+  {
+    "sn": 324,
+    "school": "OLOMET SS",
+    "district": "KABERAMAIDO",
+    "emisCode": "550003",
+    "studentId": ""
+  },
+  {
+    "sn": 325,
+    "school": "KALAKI SS",
+    "district": "KABERAMAIDO",
+    "emisCode": "10548",
+    "studentId": ""
+  },
+  {
+    "sn": 326,
+    "school": "LWALA GIRLS SS",
+    "district": "KABERAMAIDO",
+    "emisCode": "10563",
+    "studentId": ""
+  },
+  {
+    "sn": 327,
+    "school": "KABERAMAIDO COMP.SS",
+    "district": "KABERAMAIDO",
+    "emisCode": "348037",
+    "studentId": ""
+  },
+  {
+    "sn": 328,
+    "school": "BISHOP DUNSTAN S.S.S",
+    "district": "KALANGALA",
+    "emisCode": "3054",
+    "studentId": ""
+  },
+  {
+    "sn": 329,
+    "school": "SSERWANGA LWANGA MEM S.S.S",
+    "district": "KALANGALA",
+    "emisCode": "128000",
+    "studentId": ""
+  },
+  {
+    "sn": 330,
+    "school": "BUKASA S.S",
+    "district": "KALANGALA",
+    "emisCode": "128001",
+    "studentId": ""
+  },
+  {
+    "sn": 331,
+    "school": "BULAMOGI COLLEGE GADUMIRE",
+    "district": "KALIRO",
+    "emisCode": "148014",
+    "studentId": ""
+  },
+  {
+    "sn": 332,
+    "school": "KALIRO HIGH SCHOOL",
+    "district": "KALIRO",
+    "emisCode": "148037",
+    "studentId": ""
+  },
+  {
+    "sn": 333,
+    "school": "BUDINI S S S",
+    "district": "KALIRO",
+    "emisCode": "20292",
+    "studentId": ""
+  },
+  {
+    "sn": 334,
+    "school": "NAMUGONGO SEED SS",
+    "district": "KALIRO",
+    "emisCode": "148047",
+    "studentId": ""
+  },
+  {
+    "sn": 335,
+    "school": "KANAMBATIKO SS",
+    "district": "KALIRO",
+    "emisCode": "148057",
+    "studentId": ""
+  },
+  {
+    "sn": 336,
+    "school": "NAMWIMA SSS",
+    "district": "KALIRO",
+    "emisCode": "148043",
+    "studentId": ""
+  },
+  {
+    "sn": 337,
+    "school": "LUTENGO S.S.S",
+    "district": "KALUNGU",
+    "emisCode": "5687",
+    "studentId": ""
+  },
+  {
+    "sn": 338,
+    "school": "ST CHARLES LWANGA SS KASASA",
+    "district": "KALUNGU",
+    "emisCode": "0",
+    "studentId": ""
+  },
+  {
+    "sn": 339,
+    "school": "KABUKUNGE MOSLEM S.S",
+    "district": "KALUNGU",
+    "emisCode": "5701",
+    "studentId": ""
+  },
+  {
+    "sn": 340,
+    "school": "KABUNGO S.S",
+    "district": "KALUNGU",
+    "emisCode": "5705",
+    "studentId": ""
+  },
+  {
+    "sn": 341,
+    "school": "KYATO S.S",
+    "district": "KALUNGU",
+    "emisCode": "5694",
+    "studentId": ""
+  },
+  {
+    "sn": 342,
+    "school": "HOLY FAMILY KYAMULIBWA",
+    "district": "KALUNGU",
+    "emisCode": "228138",
+    "studentId": ""
+  },
+  {
+    "sn": 343,
+    "school": "KYAGAMBIDDWA",
+    "district": "KALUNGU",
+    "emisCode": "5740",
+    "studentId": ""
+  },
+  {
+    "sn": 344,
+    "school": "ST BALIKUDDEMBE S.S LWABENGE",
+    "district": "KALUNGU",
+    "emisCode": "5739",
+    "studentId": ""
+  },
+  {
+    "sn": 345,
+    "school": "KOLOLO HS",
+    "district": "KAMPALA",
+    "emisCode": "3100",
+    "studentId": ""
+  },
+  {
+    "sn": 346,
+    "school": "KAMPALA H.S",
+    "district": "KAMPALA",
+    "emisCode": "3124",
+    "studentId": ""
+  },
+  {
+    "sn": 347,
+    "school": "KOLOLO SS",
+    "district": "KAMPALA",
+    "emisCode": "3097",
+    "studentId": ""
+  },
+  {
+    "sn": 348,
+    "school": "CITY HIGH",
+    "district": "KAMPALA",
+    "emisCode": "20295",
+    "studentId": ""
+  },
+  {
+    "sn": 349,
+    "school": "KITANTE HILL SCHOOL",
+    "district": "KAMPALA",
+    "emisCode": "20309",
+    "studentId": ""
+  },
+  {
+    "sn": 350,
+    "school": "OLD KAMPALA SSS",
+    "district": "KAMPALA",
+    "emisCode": "20342",
+    "studentId": ""
+  },
+  {
+    "sn": 351,
+    "school": "KAWEMPE MUSLIM",
+    "district": "KAMPALA",
+    "emisCode": "20361",
+    "studentId": ""
+  },
+  {
+    "sn": 352,
+    "school": "MAKERERE COLLEGE",
+    "district": "KAMPALA",
+    "emisCode": "20375",
+    "studentId": ""
+  },
+  {
+    "sn": 353,
+    "school": "ST DENIS SSEBUGWAWO SS GGABA",
+    "district": "KAMPALA",
+    "emisCode": "138034",
+    "studentId": ""
+  },
+  {
+    "sn": 354,
+    "school": "KIBULI S S S",
+    "district": "KAMPALA",
+    "emisCode": "20398",
+    "studentId": ""
+  },
+  {
+    "sn": 355,
+    "school": "ST PETER NSAMBYA",
+    "district": "KAMPALA",
+    "emisCode": "20398",
+    "studentId": ""
+  },
+  {
+    "sn": 356,
+    "school": "KALINABIRI S S",
+    "district": "KAMPALA",
+    "emisCode": "20404",
+    "studentId": ""
+  },
+  {
+    "sn": 357,
+    "school": "NABISUNSA GIRLS",
+    "district": "KAMPALA",
+    "emisCode": "20407",
+    "studentId": ""
+  },
+  {
+    "sn": 358,
+    "school": "LUZIRA SS",
+    "district": "KAMPALA",
+    "emisCode": "3313",
+    "studentId": ""
+  },
+  {
+    "sn": 359,
+    "school": "UPPER PRISON INMATES SS LUZIRA",
+    "district": "KAMPALA",
+    "emisCode": "111111",
+    "studentId": ""
+  },
+  {
+    "sn": 360,
+    "school": "KYAMBOGO COLLEGE S",
+    "district": "KAMPALA",
+    "emisCode": "20408",
+    "studentId": ""
+  },
+  {
+    "sn": 361,
+    "school": "MENGO S S S",
+    "district": "KAMPALA",
+    "emisCode": "20457",
+    "studentId": ""
+  },
+  {
+    "sn": 362,
+    "school": "KITEBI S.S",
+    "district": "KAMPALA",
+    "emisCode": "3395",
+    "studentId": ""
+  },
+  {
+    "sn": 363,
+    "school": "NATETE MUSLIM H.S",
+    "district": "KAMPALA",
+    "emisCode": "3411",
+    "studentId": ""
+  },
+  {
+    "sn": 364,
+    "school": "MACKAY COLLEGE SCHOOL",
+    "district": "KAMPALA",
+    "emisCode": "3412",
+    "studentId": ""
+  },
+  {
+    "sn": 365,
+    "school": "LUBIRI S S S",
+    "district": "KAMPALA",
+    "emisCode": "3428",
+    "studentId": ""
+  },
+  {
+    "sn": 366,
+    "school": "BALAWOLI SS",
+    "district": "KAMULI",
+    "emisCode": "3503",
+    "studentId": ""
+  },
+  {
+    "sn": 367,
+    "school": "KABUKYE SS",
+    "district": "KAMULI",
+    "emisCode": "3548",
+    "studentId": ""
+  },
+  {
+    "sn": 368,
+    "school": "BUSOGA HIGH",
+    "district": "KAMULI",
+    "emisCode": "20536",
+    "studentId": ""
+  },
+  {
+    "sn": 369,
+    "school": "NAMASAGALI COLLEGE",
+    "district": "KAMULI",
+    "emisCode": "3601",
+    "studentId": ""
+  },
+  {
+    "sn": 370,
+    "school": "ST PETER'S NAMWENDWA SS",
+    "district": "KAMULI",
+    "emisCode": "3611",
+    "studentId": ""
+  },
+  {
+    "sn": 371,
+    "school": "BUGULUMBYA SS",
+    "district": "KAMULI",
+    "emisCode": "148018",
+    "studentId": ""
+  },
+  {
+    "sn": 372,
+    "school": "MATUUMU SS",
+    "district": "KAMULI",
+    "emisCode": "3715",
+    "studentId": ""
+  },
+  {
+    "sn": 373,
+    "school": "BUZAAYA SS",
+    "district": "KAMULI",
+    "emisCode": "3711",
+    "studentId": ""
+  },
+  {
+    "sn": 374,
+    "school": "ST PAUL S.S MBULAMUTI",
+    "district": "KAMULI",
+    "emisCode": "3730",
+    "studentId": ""
+  },
+  {
+    "sn": 375,
+    "school": "KAMULI GIRLS' COLLEGE",
+    "district": "KAMULI",
+    "emisCode": "3744",
+    "studentId": ""
+  },
+  {
+    "sn": 376,
+    "school": "LUZINGA SSS",
+    "district": "KAMULI",
+    "emisCode": "3748",
+    "studentId": ""
+  },
+  {
+    "sn": 377,
+    "school": "BIGULI SS",
+    "district": "KAMWENGE",
+    "emisCode": "118011",
+    "studentId": ""
+  },
+  {
+    "sn": 378,
+    "school": "BUGAMBE SS",
+    "district": "HOIMA",
+    "emisCode": "78014",
+    "studentId": ""
+  },
+  {
+    "sn": 379,
+    "school": "BUHIMBA SS",
+    "district": "HOIMA",
+    "emisCode": "1646",
+    "studentId": ""
+  },
+  {
+    "sn": 380,
+    "school": "KABWOYA S.S",
+    "district": "HOIMA",
+    "emisCode": "78032",
+    "studentId": ""
+  },
+  {
+    "sn": 381,
+    "school": "KIZIRANFUMBI SS",
+    "district": "HOIMA",
+    "emisCode": "78018",
+    "studentId": ""
+  },
+  {
+    "sn": 382,
+    "school": "MUNTEME FATIMA COLLEGE",
+    "district": "HOIMA",
+    "emisCode": "78019",
+    "studentId": ""
+  },
+  {
+    "sn": 383,
+    "school": "ST ANDREA KAAHWA'S COLLEGE",
+    "district": "HOIMA MC",
+    "emisCode": "1576",
+    "studentId": ""
+  },
+  {
+    "sn": 384,
+    "school": "KITARA SSS",
+    "district": "HOIMA MC",
+    "emisCode": "78001",
+    "studentId": ""
+  },
+  {
+    "sn": 385,
+    "school": "BWIKYA MUSLIM SS",
+    "district": "HOIMA MC",
+    "emisCode": "1561",
+    "studentId": ""
+  },
+  {
+    "sn": 386,
+    "school": "BUHANIKA SEED S.S",
+    "district": "HOIMA MC",
+    "emisCode": "78055",
+    "studentId": ""
+  },
+  {
+    "sn": 387,
+    "school": "BIGYERA S.S",
+    "district": "IBANDA",
+    "emisCode": "6687",
+    "studentId": ""
+  },
+  {
+    "sn": 388,
+    "school": "IBANDA S S",
+    "district": "IBANDA",
+    "emisCode": "2193",
+    "studentId": ""
+  },
+  {
+    "sn": 389,
+    "school": "KIBUBURA S S",
+    "district": "IBANDA",
+    "emisCode": "21860",
+    "studentId": ""
+  },
+  {
+    "sn": 390,
+    "school": "KAGONGO S.S",
+    "district": "IBANDA",
+    "emisCode": "6783",
+    "studentId": ""
+  },
+  {
+    "sn": 391,
+    "school": "ISHONGORORO H.S",
+    "district": "IBANDA",
+    "emisCode": "6702",
+    "studentId": ""
+  },
+  {
+    "sn": 392,
+    "school": "RYABATENGA S.S",
+    "district": "IBANDA",
+    "emisCode": "6803",
+    "studentId": ""
+  },
+  {
+    "sn": 393,
+    "school": "RWENKOBWA SEC.SCH.",
+    "district": "IBANDA",
+    "emisCode": "6713",
+    "studentId": ""
+  },
+  {
+    "sn": 394,
+    "school": "ST ANNE'S S.S KIHANI",
+    "district": "IBANDA",
+    "emisCode": "6727",
+    "studentId": ""
+  },
+  {
+    "sn": 395,
+    "school": "NYABUHIKYE S.S",
+    "district": "IBANDA",
+    "emisCode": "6744",
+    "studentId": ""
+  },
+  {
+    "sn": 396,
+    "school": "NYAMAREBE SEED S.S",
+    "district": "IBANDA",
+    "emisCode": "258006",
+    "studentId": ""
+  },
+  {
+    "sn": 397,
+    "school": "MWAMBA SEC.SCH.",
+    "district": "IBANDA",
+    "emisCode": "6760",
+    "studentId": ""
+  },
+  {
+    "sn": 398,
+    "school": "BUSEMBATIA S S",
+    "district": "IGANGA",
+    "emisCode": "1755",
+    "studentId": ""
+  },
+  {
+    "sn": 399,
+    "school": "BUBINGA H S",
+    "district": "IGANGA",
+    "emisCode": "1697",
+    "studentId": ""
+  },
+  {
+    "sn": 400,
+    "school": "BULUNGULI SEED SS",
+    "district": "IGANGA",
+    "emisCode": "",
+    "studentId": ""
+  },
+  {
+    "sn": 401,
+    "school": "NKUUTU MEMORIAL SCHOOL",
+    "district": "IGANGA",
+    "emisCode": "1720",
+    "studentId": ""
+  },
+  {
+    "sn": 402,
+    "school": "KYABENDA SS",
+    "district": "KAMWENGE",
+    "emisCode": "2840",
+    "studentId": ""
+  },
+  {
+    "sn": 403,
+    "school": "MPANGA PARENTS SS",
+    "district": "KAMWENGE",
+    "emisCode": "478021",
+    "studentId": ""
+  },
+  {
+    "sn": 404,
+    "school": "KAMWEGE COLLEGE SCHOOL",
+    "district": "KAMWENGE",
+    "emisCode": "478019",
+    "studentId": ""
+  },
+  {
+    "sn": 405,
+    "school": "KAMWENGE SS",
+    "district": "KAMWENGE",
+    "emisCode": "2842",
+    "studentId": ""
+  },
+  {
+    "sn": 406,
+    "school": "RWAMWANJA SS",
+    "district": "KAMWENGE",
+    "emisCode": "2867",
+    "studentId": ""
+  },
+  {
+    "sn": 407,
+    "school": "STELLA MARIS GIRLS SS BUNENA",
+    "district": "KAMWENGE",
+    "emisCode": "2886",
+    "studentId": ""
+  },
+  {
+    "sn": 408,
+    "school": "KITAGWENDA HIGH S",
+    "district": "KAMWENGE",
+    "emisCode": "22466",
+    "studentId": ""
+  },
+  {
+    "sn": 409,
+    "school": "MAHYORO SS",
+    "district": "KAMWENGE",
+    "emisCode": "2899",
+    "studentId": ""
+  },
+  {
+    "sn": 410,
+    "school": "KICWAMBA SS",
+    "district": "KAMWENGE",
+    "emisCode": "2918",
+    "studentId": ""
+  },
+  {
+    "sn": 411,
+    "school": "NYABBANI SS",
+    "district": "KAMWENGE",
+    "emisCode": "2910",
+    "studentId": ""
+  },
+  {
+    "sn": 412,
+    "school": "BISHOP COMBONI COLLEGE KAMBUGA",
+    "district": "KANUNGU",
+    "emisCode": "10176",
+    "studentId": ""
+  },
+  {
+    "sn": 413,
+    "school": "KAMBUGA SSS",
+    "district": "KANUNGU",
+    "emisCode": "10177",
+    "studentId": ""
+  },
+  {
+    "sn": 414,
+    "school": "SAN GIOVANNI SCHOOL MAKIRO",
+    "district": "KANUNGU",
+    "emisCode": "338001",
+    "studentId": ""
+  },
+  {
+    "sn": 415,
+    "school": "KINKIZI HIGH SCHOOL",
+    "district": "KANUNGU",
+    "emisCode": "10227",
+    "studentId": ""
+  },
+  {
+    "sn": 416,
+    "school": "BUREMA SSS",
+    "district": "KANUNGU",
+    "emisCode": "10267",
+    "studentId": ""
+  },
+  {
+    "sn": 417,
+    "school": "NYAMIYAGA SS",
+    "district": "KANUNGU",
+    "emisCode": "10195",
+    "studentId": ""
+  },
+  {
+    "sn": 418,
+    "school": "ST PIUS NYAMWEGABIRA",
+    "district": "KANUNGU",
+    "emisCode": "10212",
+    "studentId": ""
+  },
+  {
+    "sn": 419,
+    "school": "RUSHOROZA SEED SCHOOL",
+    "district": "KANUNGU",
+    "emisCode": "560026",
+    "studentId": ""
+  },
+  {
+    "sn": 420,
+    "school": "KIHIHI HIGH SCHOOL",
+    "district": "KANUNGU",
+    "emisCode": "60027",
+    "studentId": ""
+  },
+  {
+    "sn": 421,
+    "school": "KIRIMA COMMUNITY SS",
+    "district": "KANUNGU",
+    "emisCode": "560017",
+    "studentId": ""
+  },
+  {
+    "sn": 422,
+    "school": "BISHOP CALIST SSS MPUNGU",
+    "district": "KANUNGU",
+    "emisCode": "560028",
+    "studentId": ""
+  },
+  {
+    "sn": 423,
+    "school": "NYAKINONI",
+    "district": "KANUNGU",
+    "emisCode": "10235",
+    "studentId": ""
+  },
+  {
+    "sn": 424,
+    "school": "NYAMIRAMA SEED SECONDARY SCHOOL",
+    "district": "KANUNGU",
+    "emisCode": "480155",
+    "studentId": ""
+  },
+  {
+    "sn": 425,
+    "school": "NYAKABUNGO G.B SSS",
+    "district": "KANUNGU",
+    "emisCode": "338008",
+    "studentId": ""
+  },
+  {
+    "sn": 426,
+    "school": "RUGYEYO SSS",
+    "district": "KANUNGU",
+    "emisCode": "10241",
+    "studentId": ""
+  },
+  {
+    "sn": 427,
+    "school": "ST AUGUSTINE RUTENGA",
+    "district": "KANUNGU",
+    "emisCode": "10259",
+    "studentId": ""
+  },
+  {
+    "sn": 428,
+    "school": "ST PAUL COMPREHENSIVE S.S KAPCHESOMBE",
+    "district": "KAPCHORWA",
+    "emisCode": "158006",
+    "studentId": ""
+  },
+  {
+    "sn": 429,
+    "school": "KAPCHORWA S.S",
+    "district": "KAPCHORWA",
+    "emisCode": "3857",
+    "studentId": ""
+  },
+  {
+    "sn": 430,
+    "school": "KASEREM S.S",
+    "district": "KAPCHORWA",
+    "emisCode": "3839",
+    "studentId": ""
+  },
+  {
+    "sn": 431,
+    "school": "SIPI S.S",
+    "district": "KAPCHORWA",
+    "emisCode": "3849",
+    "studentId": ""
+  },
+  {
+    "sn": 432,
+    "school": "GAMATUI GIRLS",
+    "district": "KAPCHORWA",
+    "emisCode": "3844",
+    "studentId": ""
+  },
+  {
+    "sn": 433,
+    "school": "SEBEI COLLEGE TEGERES",
+    "district": "KAPCHORWA",
+    "emisCode": "20619",
+    "studentId": ""
+  },
+  {
+    "sn": 434,
+    "school": "ST CHARLES VOCATIONAL S.S.KASANGA",
+    "district": "KASESE",
+    "emisCode": "3864",
+    "studentId": ""
+  },
+  {
+    "sn": 435,
+    "school": "KARAMBI S.S",
+    "district": "KASESE",
+    "emisCode": "3886",
+    "studentId": ""
+  },
+  {
+    "sn": 436,
+    "school": "ST THEREZA GIRLS S.S",
+    "district": "KASESE",
+    "emisCode": "3912",
+    "studentId": ""
+  },
+  {
+    "sn": 437,
+    "school": "KISINGA VOCATIONAL S.S",
+    "district": "KASESE",
+    "emisCode": "3911",
+    "studentId": ""
+  },
+  {
+    "sn": 438,
+    "school": "SAAD MEMORIAL S.S",
+    "district": "KASESE",
+    "emisCode": "3900",
+    "studentId": ""
+  },
+  {
+    "sn": 439,
+    "school": "KITOLHU S.S",
+    "district": "KASESE",
+    "emisCode": "3929",
+    "studentId": ""
+  },
+  {
+    "sn": 440,
+    "school": "MUTANYWANA SEC SCH",
+    "district": "KASESE",
+    "emisCode": "3944",
+    "studentId": ""
+  },
+  {
+    "sn": 441,
+    "school": "MAHANGO.S.S",
+    "district": "KASESE",
+    "emisCode": "168037",
+    "studentId": ""
+  },
+  {
+    "sn": 442,
+    "school": "BWERA.S.S",
+    "district": "KASESE",
+    "emisCode": "3875",
+    "studentId": ""
+  },
+  {
+    "sn": 443,
+    "school": "MUNKUNYU S.S",
+    "district": "KASESE",
+    "emisCode": "3986",
+    "studentId": ""
+  },
+  {
+    "sn": 444,
+    "school": "NYAKIYUMBU SEC SCH",
+    "district": "KASESE",
+    "emisCode": "3976",
+    "studentId": ""
+  },
+  {
+    "sn": 445,
+    "school": "RWENZORI HIGH SCH",
+    "district": "KASESE",
+    "emisCode": "3997",
+    "studentId": ""
+  },
+  {
+    "sn": 446,
+    "school": "KARUSANDARA SEED SEC SCH - SEED",
+    "district": "KASESE",
+    "emisCode": "168000",
+    "studentId": ""
+  },
+  {
+    "sn": 447,
+    "school": "LAKE KATWE SEC SCH",
+    "district": "KASESE",
+    "emisCode": "4136",
+    "studentId": ""
+  },
+  {
+    "sn": 448,
+    "school": "KURUHE HIGH SCH",
+    "district": "KASESE",
+    "emisCode": "4130",
+    "studentId": ""
+  },
+  {
+    "sn": 449,
+    "school": "RUGENDEBARA YMCA VOC S.S",
+    "district": "KASESE",
+    "emisCode": "168005",
+    "studentId": ""
+  },
+  {
+    "sn": 450,
+    "school": "HAMUKUNGU PARENTS SCH",
+    "district": "KASESE",
+    "emisCode": "4046",
+    "studentId": ""
+  },
+  {
+    "sn": 451,
+    "school": "KILEMBE S.S",
+    "district": "KASESE MC",
+    "emisCode": "4045",
+    "studentId": ""
+  },
+  {
+    "sn": 452,
+    "school": "MT RWENZORI GIRLS S.S",
+    "district": "KASESE MC",
+    "emisCode": "168044",
+    "studentId": ""
+  },
+  {
+    "sn": 453,
+    "school": "KASESE SECONDARY SCHOOL",
+    "district": "KASESE MC",
+    "emisCode": "4024",
+    "studentId": ""
+  },
+  {
+    "sn": 454,
+    "school": "MAGORO COMPREHENSIVE S.S.S",
+    "district": "KATAKWI",
+    "emisCode": "12519",
+    "studentId": ""
+  },
+  {
+    "sn": 455,
+    "school": "KAPUJAN COMMUNITY S.S",
+    "district": "KATAKWI",
+    "emisCode": "448014",
+    "studentId": ""
+  },
+  {
+    "sn": 456,
+    "school": "KATAKWI H.S",
+    "district": "KATAKWI",
+    "emisCode": "12514",
+    "studentId": ""
+  },
+  {
+    "sn": 457,
+    "school": "NGARIAM SEED S.S",
+    "district": "KATAKWI",
+    "emisCode": "448016",
+    "studentId": ""
+  },
+  {
+    "sn": 458,
+    "school": "TOROMA S.S",
+    "district": "KATAKWI",
+    "emisCode": "12546",
+    "studentId": ""
+  },
+  {
+    "sn": 459,
+    "school": "ONGONGONJA S.S",
+    "district": "KATAKWI",
+    "emisCode": "448013",
+    "studentId": ""
+  },
+  {
+    "sn": 460,
+    "school": "USUK S.S",
+    "district": "KATAKWI",
+    "emisCode": "12565",
+    "studentId": ""
+  },
+  {
+    "sn": 461,
+    "school": "BAALE S.S",
+    "district": "KAYUNGA",
+    "emisCode": "8871",
+    "studentId": ""
+  },
+  {
+    "sn": 462,
+    "school": "GALIRAYA SEED S.S",
+    "district": "KAYUNGA",
+    "emisCode": "308000",
+    "studentId": ""
+  },
+  {
+    "sn": 463,
+    "school": "KITATYA S.S",
+    "district": "KAYUNGA",
+    "emisCode": "8924",
+    "studentId": ""
+  },
+  {
+    "sn": 464,
+    "school": "BUSAANA S.S.S",
+    "district": "KAYUNGA",
+    "emisCode": "9555",
+    "studentId": ""
+  },
+  {
+    "sn": 465,
+    "school": "KANGULUMIRA PUBLIC S.S",
+    "district": "KAYUNGA",
+    "emisCode": "498012",
+    "studentId": ""
+  },
+  {
+    "sn": 466,
+    "school": "NAMAGABI S.S",
+    "district": "KAYUNGA",
+    "emisCode": "9611",
+    "studentId": ""
+  },
+  {
+    "sn": 467,
+    "school": "KANJUKI S S",
+    "district": "KAYUNGA",
+    "emisCode": "22544",
+    "studentId": ""
+  },
+  {
+    "sn": 468,
+    "school": "NDEEBA S.S.S",
+    "district": "KAYUNGA",
+    "emisCode": "9592",
+    "studentId": ""
+  },
+  {
+    "sn": 469,
+    "school": "ST M. KALEMBA S.S NAZIGO",
+    "district": "KAYUNGA",
+    "emisCode": "22559",
+    "studentId": ""
+  },
+  {
+    "sn": 470,
+    "school": "ST EDWARDS BUKUMI",
+    "district": "KIBAALE",
+    "emisCode": "11020",
+    "studentId": ""
+  },
+  {
+    "sn": 471,
+    "school": "UGANDA MARTYRS CEN SS, KAKUMIRO",
+    "district": "KIBAALE",
+    "emisCode": "11012",
+    "studentId": ""
+  },
+  {
+    "sn": 472,
+    "school": "ST ALBERT SSS KAKINDO",
+    "district": "KIBAALE",
+    "emisCode": "11025",
+    "studentId": ""
+  },
+  {
+    "sn": 473,
+    "school": "ST JOSEPH SS KASAMBYA",
+    "district": "KIBAALE",
+    "emisCode": "11034",
+    "studentId": ""
+  },
+  {
+    "sn": 474,
+    "school": "KISIITA SEED SS",
+    "district": "KIBAALE",
+    "emisCode": "11075",
+    "studentId": ""
+  },
+  {
+    "sn": 475,
+    "school": "NALWEYO SS",
+    "district": "KIBAALE",
+    "emisCode": "11069",
+    "studentId": ""
+  },
+  {
+    "sn": 476,
+    "school": "ST JOSEPH SS NKOOKO",
+    "district": "KIBAALE",
+    "emisCode": "368050",
+    "studentId": ""
+  },
+  {
+    "sn": 477,
+    "school": "BWIKARA S.S",
+    "district": "KIBAALE",
+    "emisCode": "11084",
+    "studentId": ""
+  },
+  {
+    "sn": 478,
+    "school": "KAGADI SS",
+    "district": "KIBAALE",
+    "emisCode": "11101",
+    "studentId": ""
+  },
+  {
+    "sn": 479,
+    "school": "NAIGANA SS",
+    "district": "KIBAALE",
+    "emisCode": "11138",
+    "studentId": ""
+  },
+  {
+    "sn": 480,
+    "school": "UGANDA MARTYRS SS MUGALIKE",
+    "district": "KIBAALE",
+    "emisCode": "11135",
+    "studentId": ""
+  },
+  {
+    "sn": 481,
+    "school": "MABAALE SS",
+    "district": "KIBAALE",
+    "emisCode": "11154",
+    "studentId": ""
+  },
+  {
+    "sn": 482,
+    "school": "MPEEFU SEED SS",
+    "district": "KIBAALE",
+    "emisCode": "368036",
+    "studentId": ""
+  },
+  {
+    "sn": 483,
+    "school": "ST ADOLF TIBEYALIRWA S.S",
+    "district": "KIBAALE",
+    "emisCode": "11171",
+    "studentId": ""
+  },
+  {
+    "sn": 484,
+    "school": "ST MARGRET MARY GIRLS SS",
+    "district": "KIBAALE",
+    "emisCode": "368025",
+    "studentId": ""
+  },
+  {
+    "sn": 485,
+    "school": "BUYANJA SS",
+    "district": "KIBAALE",
+    "emisCode": "11215",
+    "studentId": ""
+  },
+  {
+    "sn": 486,
+    "school": "ST KIZITO SS KIBEDI",
+    "district": "KIBAALE",
+    "emisCode": "11237",
+    "studentId": ""
+  },
+  {
+    "sn": 487,
+    "school": "NYAMARWA SS",
+    "district": "KIBAALE",
+    "emisCode": "11220",
+    "studentId": ""
+  },
+  {
+    "sn": 488,
+    "school": "BUKOMERO SECONDARY SCHOOL",
+    "district": "KIBOGA",
+    "emisCode": "11255",
+    "studentId": ""
+  },
+  {
+    "sn": 489,
+    "school": "BUSULWA MEMORIAL SS",
+    "district": "KIBOGA",
+    "emisCode": "11277",
+    "studentId": ""
+  },
+  {
+    "sn": 490,
+    "school": "BAMUSUTA SS",
+    "district": "KIBOGA",
+    "emisCode": "11332",
+    "studentId": ""
+  },
+  {
+    "sn": 491,
+    "school": "LWAMATA SEED SS",
+    "district": "KIBOGA",
+    "emisCode": "378028",
+    "studentId": ""
+  },
+  {
+    "sn": 492,
+    "school": "BUSETA SS",
+    "district": "KIBUKU",
+    "emisCode": "11667",
+    "studentId": ""
+  },
+  {
+    "sn": 493,
+    "school": "KAGUMU SS",
+    "district": "KIBUKU",
+    "emisCode": "11658",
+    "studentId": ""
+  },
+  {
+    "sn": 494,
+    "school": "KIBUKU SS",
+    "district": "KIBUKU",
+    "emisCode": "11692",
+    "studentId": ""
+  },
+  {
+    "sn": 495,
+    "school": "NABISWA SS",
+    "district": "KIBUKU",
+    "emisCode": "11684",
+    "studentId": ""
+  },
+  {
+    "sn": 496,
+    "school": "BUREMBA S S",
+    "district": "KIRUHURA",
+    "emisCode": "7013",
+    "studentId": ""
+  },
+  {
+    "sn": 497,
+    "school": "BURUNGA SEED SECONDARY SCHOOL",
+    "district": "KIRUHURA",
+    "emisCode": "720014",
+    "studentId": ""
+  },
+  {
+    "sn": 498,
+    "school": "KANONI S S S",
+    "district": "KIRUHURA",
+    "emisCode": "7044",
+    "studentId": ""
+  },
+  {
+    "sn": 499,
+    "school": "KAZO S S S",
+    "district": "KIRUHURA",
+    "emisCode": "7050",
+    "studentId": ""
+  },
+  {
+    "sn": 500,
+    "school": "RWEMIKOMA SEED S S S",
+    "district": "KIRUHURA",
+    "emisCode": "600002",
+    "studentId": ""
+  },
+  {
+    "sn": 501,
+    "school": "LAKE MBURO SENIOR SECONDARY SCHOOL",
+    "district": "KIRUHURA",
+    "emisCode": "7166",
+    "studentId": ""
+  },
+  {
+    "sn": 502,
+    "school": "KASHONGI HIGH SCHOOL",
+    "district": "KIRUHURA",
+    "emisCode": "7120",
+    "studentId": ""
+  },
+  {
+    "sn": 503,
+    "school": "KAARO HIGH SCHOOL",
+    "district": "KIRUHURA",
+    "emisCode": "7127",
+    "studentId": ""
+  },
+  {
+    "sn": 504,
+    "school": "KIKATSI SEED SECONDARY SCHOOL",
+    "district": "KIRUHURA",
+    "emisCode": "600014",
+    "studentId": ""
+  },
+  {
+    "sn": 505,
+    "school": "SANGA SEN SEC SCHOOL",
+    "district": "KIRUHURA",
+    "emisCode": "258064",
+    "studentId": ""
+  },
+  {
+    "sn": 506,
+    "school": "KIGUMBA S.S .S",
+    "district": "KIRYANDONGO",
+    "emisCode": "6016",
+    "studentId": ""
+  },
+  {
+    "sn": 507,
+    "school": "MASINDI PORT S.S",
+    "district": "KIRYANDONGO",
+    "emisCode": "238024",
+    "studentId": ""
+  },
+  {
+    "sn": 508,
+    "school": "MUTUNDA S.S.S",
+    "district": "KIRYANDONGO",
+    "emisCode": "6069",
+    "studentId": ""
+  },
+  {
+    "sn": 509,
+    "school": "KIBANDA S.S.S",
+    "district": "KIRYANDONGO",
+    "emisCode": "6055",
+    "studentId": ""
+  },
+  {
+    "sn": 510,
+    "school": "NYAMIREMBE SSS",
+    "district": "KISORO",
+    "emisCode": "11513",
+    "studentId": ""
+  },
+  {
+    "sn": 511,
+    "school": "BUSANZA SSS",
+    "district": "KISORO",
+    "emisCode": "11425",
+    "studentId": ""
+  },
+  {
+    "sn": 512,
+    "school": "CHAHI SEED SSS",
+    "district": "KISORO",
+    "emisCode": "388012",
+    "studentId": ""
+  },
+  {
+    "sn": 513,
+    "school": "KANABA SS",
+    "district": "KISORO",
+    "emisCode": "388001",
+    "studentId": ""
+  },
+  {
+    "sn": 514,
+    "school": "IRYARUVUMBA H.S",
+    "district": "KISORO",
+    "emisCode": "11437",
+    "studentId": ""
+  },
+  {
+    "sn": 515,
+    "school": "SESEME S.S",
+    "district": "KISORO",
+    "emisCode": "11470",
+    "studentId": ""
+  },
+  {
+    "sn": 516,
+    "school": "MURAMBA SEED SSS",
+    "district": "KISORO",
+    "emisCode": "388013",
+    "studentId": ""
+  },
+  {
+    "sn": 517,
+    "school": "KABAMI SSS",
+    "district": "KISORO",
+    "emisCode": "11522",
+    "studentId": ""
+  },
+  {
+    "sn": 518,
+    "school": "ST GETRUDE'S GIRLS VOC. S.S.S",
+    "district": "KISORO",
+    "emisCode": "22119",
+    "studentId": ""
+  },
+  {
+    "sn": 519,
+    "school": "ST PAUL MUTOLERE S.S.S",
+    "district": "KISORO",
+    "emisCode": "22118",
+    "studentId": ""
+  },
+  {
+    "sn": 520,
+    "school": "ST PETERS RWANZU SS",
+    "district": "KISORO",
+    "emisCode": "11457",
+    "studentId": ""
+  },
+  {
+    "sn": 521,
+    "school": "KABINDI SS",
+    "district": "KISORO",
+    "emisCode": "11500",
+    "studentId": ""
+  },
+  {
+    "sn": 522,
+    "school": "MUHANGA SS",
+    "district": "KISORO",
+    "emisCode": "11534",
+    "studentId": ""
+  },
+  {
+    "sn": 523,
+    "school": "KITGUM HIGH SCHOOL",
+    "district": "KITGUM",
+    "emisCode": "4347",
+    "studentId": ""
+  },
+  {
+    "sn": 524,
+    "school": "KITGUM MATIDI SEED SS",
+    "district": "KITGUM",
+    "emisCode": "178001",
+    "studentId": ""
+  },
+  {
+    "sn": 525,
+    "school": "Y.Y OKOT MEMORIAL COLLEGE",
+    "district": "KITGUM",
+    "emisCode": "4335",
+    "studentId": ""
+  },
+  {
+    "sn": 526,
+    "school": "LAGORO SEED SECONDARY SCHOOL",
+    "district": "KITGUM",
+    "emisCode": "",
+    "studentId": ""
+  },
+  {
+    "sn": 527,
+    "school": "ARCH-JANANI LUWUMU MEM. SCHOOL",
+    "district": "KITGUM",
+    "emisCode": "4368",
+    "studentId": ""
+  },
+  {
+    "sn": 528,
+    "school": "NAMOKORA VOC S.S",
+    "district": "KITGUM",
+    "emisCode": "4377",
+    "studentId": ""
+  },
+  {
+    "sn": 529,
+    "school": "OMIYA ANYIMA SS",
+    "district": "KITGUM",
+    "emisCode": "160337",
+    "studentId": ""
+  },
+  {
+    "sn": 530,
+    "school": "OROM SEED SECONDARY SCHOOL",
+    "district": "KITGUM",
+    "emisCode": "",
+    "studentId": ""
+  },
+  {
+    "sn": 531,
+    "school": "NYANGILIA S.S",
+    "district": "KOBOKO",
+    "emisCode": "477",
+    "studentId": ""
+  },
+  {
+    "sn": 532,
+    "school": "ST CHARLES LWANGA COLLEGE KOBOKO",
+    "district": "KOBOKO",
+    "emisCode": "491",
+    "studentId": ""
+  },
+  {
+    "sn": 533,
+    "school": "NYARILO S.S",
+    "district": "KOBOKO",
+    "emisCode": "38035",
+    "studentId": ""
+  },
+  {
+    "sn": 534,
+    "school": "MILLENIUM COLLEGE",
+    "district": "KOBOKO",
+    "emisCode": "630001",
+    "studentId": ""
+  },
+  {
+    "sn": 535,
+    "school": "NYAI S.S.S",
+    "district": "KOBOKO",
+    "emisCode": "486",
+    "studentId": ""
+  },
+  {
+    "sn": 536,
+    "school": "LONGIRA S.S.S",
+    "district": "KOBOKO",
+    "emisCode": "458",
+    "studentId": ""
+  },
+  {
+    "sn": 537,
+    "school": "ABOKE HIGH S.S",
+    "district": "KOLE",
+    "emisCode": "4",
+    "studentId": ""
+  },
+  {
+    "sn": 538,
+    "school": "ACULBANYA S.S",
+    "district": "KOLE",
+    "emisCode": "14",
+    "studentId": ""
+  },
+  {
+    "sn": 539,
+    "school": "AKALO S.S",
+    "district": "KOLE",
+    "emisCode": "24",
+    "studentId": ""
+  },
+  {
+    "sn": 540,
+    "school": "ALITO S.S",
+    "district": "KOLE",
+    "emisCode": "34",
+    "studentId": ""
+  },
+  {
+    "sn": 541,
+    "school": "AYER SEED S.S",
+    "district": "KOLE",
+    "emisCode": "280112",
+    "studentId": ""
+  },
+  {
+    "sn": 542,
+    "school": "KOTIDO SS",
+    "district": "KOTIDO",
+    "emisCode": "4508",
+    "studentId": ""
+  },
+  {
+    "sn": 543,
+    "school": "KANYUM COMPREHENSIVE S.S",
+    "district": "KUMI",
+    "emisCode": "4624",
+    "studentId": ""
+  },
+  {
+    "sn": 544,
+    "school": "WIGGINS S.S",
+    "district": "KUMI",
+    "emisCode": "4641",
+    "studentId": ""
+  },
+  {
+    "sn": 545,
+    "school": "MUKONGORO HIGH SCH.",
+    "district": "KUMI",
+    "emisCode": "4652",
+    "studentId": ""
+  },
+  {
+    "sn": 546,
+    "school": "NYERO ROCK HIGH SCHOOL KUMI",
+    "district": "KUMI",
+    "emisCode": "198031",
+    "studentId": ""
+  },
+  {
+    "sn": 547,
+    "school": "ONGINO S.S",
+    "district": "KUMI",
+    "emisCode": "4680",
+    "studentId": ""
+  },
+  {
+    "sn": 548,
+    "school": "CHEMANGA SEED SCH.",
+    "district": "KWEEN",
+    "emisCode": "158032",
+    "studentId": ""
+  },
+  {
+    "sn": 549,
+    "school": "KAPKOCH S.S",
+    "district": "KWEEN",
+    "emisCode": "158004",
+    "studentId": ""
+  },
+  {
+    "sn": 550,
+    "school": "CHEMWANIA S.S",
+    "district": "KWEEN",
+    "emisCode": "3800",
+    "studentId": ""
+  },
+  {
+    "sn": 551,
+    "school": "NANKANDULA SS",
+    "district": "KYANKWANZI",
+    "emisCode": "11348",
+    "studentId": ""
+  },
+  {
+    "sn": 552,
+    "school": "ST JOSEPHS S.S KYANKWANZI",
+    "district": "KYANKWANZI",
+    "emisCode": "378029",
+    "studentId": ""
+  },
+  {
+    "sn": 553,
+    "school": "ST JOSEPH'S SS VVUMBA",
+    "district": "KYANKWANZI",
+    "emisCode": "11385",
+    "studentId": ""
+  },
+  {
+    "sn": 554,
+    "school": "ST JOSEPH'S VOCATIONAL SSS, KIGANDO",
+    "district": "KYANKWANZI",
+    "emisCode": "378031",
+    "studentId": ""
+  },
+  {
+    "sn": 555,
+    "school": "KIBOGA PARENT'S SSS",
+    "district": "KYANKWANZI",
+    "emisCode": "378012",
+    "studentId": ""
+  },
+  {
+    "sn": 556,
+    "school": "BUYIMBAZI SS",
+    "district": "KYANKWANZI",
+    "emisCode": "378032",
+    "studentId": ""
+  },
+  {
+    "sn": 557,
+    "school": "ST PAUL C.O.U SS",
+    "district": "KYANKWANZI",
+    "emisCode": "",
+    "studentId": ""
+  },
+  {
+    "sn": 558,
+    "school": "HAPUUYO SEED SS",
+    "district": "KYEGEGWA",
+    "emisCode": "488014",
+    "studentId": ""
+  },
+  {
+    "sn": 559,
+    "school": "KAKABARA SSS",
+    "district": "KYEGEGWA",
+    "emisCode": "118013",
+    "studentId": ""
+  },
+  {
+    "sn": 560,
+    "school": "KASULE SEED SEC SCH",
+    "district": "KYEGEGWA",
+    "emisCode": "118014",
+    "studentId": ""
+  },
+  {
+    "sn": 561,
+    "school": "MPARA SECONDARY SCHOOL",
+    "district": "KYEGEGWA",
+    "emisCode": "118016",
+    "studentId": ""
+  },
+  {
+    "sn": 562,
+    "school": "WEKOMIRE SEC SCHOOL",
+    "district": "KYEGEGWA",
+    "emisCode": "2944",
+    "studentId": ""
+  },
+  {
+    "sn": 563,
+    "school": "HUMURA SEC SCHOOL",
+    "district": "KYEGEGWA",
+    "emisCode": "2949",
+    "studentId": ""
+  },
+  {
+    "sn": 564,
+    "school": "BUFUNJO SEED SS",
+    "district": "KYENJOJO",
+    "emisCode": "",
+    "studentId": ""
+  },
+  {
+    "sn": 565,
+    "school": "BUHEMBA SSS",
+    "district": "KYENJOJO",
+    "emisCode": "2971",
+    "studentId": ""
+  },
+  {
+    "sn": 566,
+    "school": "MADDOX SEC SCH",
+    "district": "KYENJOJO",
+    "emisCode": "2977",
+    "studentId": ""
+  },
+  {
+    "sn": 567,
+    "school": "KATOOKE SSS",
+    "district": "KYENJOJO",
+    "emisCode": "2991",
+    "studentId": ""
+  },
+  {
+    "sn": 568,
+    "school": "KISOJO SSS",
+    "district": "KYENJOJO",
+    "emisCode": "3007",
+    "studentId": ""
+  },
+  {
+    "sn": 569,
+    "school": "KYARUSOZI SS",
+    "district": "KYENJOJO",
+    "emisCode": "118018",
+    "studentId": ""
+  },
+  {
+    "sn": 570,
+    "school": "KYENJOJO SS",
+    "district": "KYENJOJO",
+    "emisCode": "3033",
+    "studentId": ""
+  },
+  {
+    "sn": 571,
+    "school": "NYANKWANZI HIGH SCHOOL",
+    "district": "KYENJOJO",
+    "emisCode": "118017",
+    "studentId": ""
+  },
+  {
+    "sn": 572,
+    "school": "NYARUKOMA SS",
+    "district": "KYENJOJO",
+    "emisCode": "3030",
+    "studentId": ""
+  },
+  {
+    "sn": 573,
+    "school": "LOKUNG SS",
+    "district": "LAMWO",
+    "emisCode": "178007",
+    "studentId": ""
+  },
+  {
+    "sn": 574,
+    "school": "PADIBE SECONDARY",
+    "district": "LAMWO",
+    "emisCode": "4440",
+    "studentId": ""
+  },
+  {
+    "sn": 575,
+    "school": "PADIBE GIRLS COMPREHENSIVE",
+    "district": "LAMWO",
+    "emisCode": "178015",
+    "studentId": ""
+  },
+  {
+    "sn": 576,
+    "school": "PALABEK S.S",
+    "district": "LAMWO",
+    "emisCode": "4452",
+    "studentId": ""
+  },
+  {
+    "sn": 577,
+    "school": "AGWENG SS",
+    "district": "LIRA",
+    "emisCode": "4880",
+    "studentId": ""
+  },
+  {
+    "sn": 578,
+    "school": "AMACH COMPLEX SS",
+    "district": "LIRA",
+    "emisCode": "4818",
+    "studentId": ""
+  },
+  {
+    "sn": 579,
+    "school": "AROMO VOC. SS",
+    "district": "LIRA",
+    "emisCode": "4835",
+    "studentId": ""
+  },
+  {
+    "sn": 580,
+    "school": "BARR SS",
+    "district": "LIRA",
+    "emisCode": "4852",
+    "studentId": ""
+  },
+  {
+    "sn": 581,
+    "school": "LIRA SS",
+    "district": "LIRA",
+    "emisCode": "208041",
+    "studentId": ""
+  },
+  {
+    "sn": 582,
+    "school": "COMBONI COLLEGE",
+    "district": "LIRA",
+    "emisCode": "4799",
+    "studentId": ""
+  },
+  {
+    "sn": 583,
+    "school": "ST KATHERINE SS",
+    "district": "LIRA",
+    "emisCode": "1866",
+    "studentId": ""
+  },
+  {
+    "sn": 584,
+    "school": "DR OBOTE COLLEGE BOROBORO",
+    "district": "LIRA",
+    "emisCode": "4806",
+    "studentId": ""
+  },
+  {
+    "sn": 585,
+    "school": "LANGO COLLEGE",
+    "district": "LIRA MC",
+    "emisCode": "4928",
+    "studentId": ""
+  },
+  {
+    "sn": 586,
+    "school": "LIRA TOWN COLLEGE",
+    "district": "LIRA MC",
+    "emisCode": "4937",
+    "studentId": ""
+  },
+  {
+    "sn": 587,
+    "school": "BUSALAMU S S",
+    "district": "LUUKA",
+    "emisCode": "2129",
+    "studentId": ""
+  },
+  {
+    "sn": 588,
+    "school": "BUKANGA SEED SCHOOL",
+    "district": "LUUKA",
+    "emisCode": "88114",
+    "studentId": ""
+  },
+  {
+    "sn": 589,
+    "school": "NAWANSEGA S S",
+    "district": "LUUKA",
+    "emisCode": "2154",
+    "studentId": ""
+  },
+  {
+    "sn": 590,
+    "school": "KIYUNGA S S",
+    "district": "LUUKA",
+    "emisCode": "2169",
+    "studentId": ""
+  },
+  {
+    "sn": 591,
+    "school": "BUSIIRO S S S",
+    "district": "LUUKA",
+    "emisCode": "88018",
+    "studentId": ""
+  },
+  {
+    "sn": 592,
+    "school": "LUTEETE SS",
+    "district": "LUWEERO",
+    "emisCode": "5370",
+    "studentId": ""
+  },
+  {
+    "sn": 593,
+    "school": "ST KALORI LWANGA SS MULAJJE",
+    "district": "LUWEERO",
+    "emisCode": "",
+    "studentId": ""
+  },
+  {
+    "sn": 594,
+    "school": "MPIGI SS",
+    "district": "LUWEERO",
+    "emisCode": "5381",
+    "studentId": ""
+  },
+  {
+    "sn": 595,
+    "school": "MAZZI VOC SSS",
+    "district": "LUWEERO",
+    "emisCode": "218016",
+    "studentId": ""
+  },
+  {
+    "sn": 596,
+    "school": "BUZZIBWERA SS",
+    "district": "LUWEERO",
+    "emisCode": "5422",
+    "studentId": ""
+  },
+  {
+    "sn": 597,
+    "school": "SEMU M MUWANGUZI SSS",
+    "district": "LUWEERO",
+    "emisCode": "218014",
+    "studentId": ""
+  },
+  {
+    "sn": 598,
+    "school": "WAKATAYI SS",
+    "district": "LUWEERO",
+    "emisCode": "5434",
+    "studentId": ""
+  },
+  {
+    "sn": 599,
+    "school": "BOMBO ARMY SS",
+    "district": "LUWEERO",
+    "emisCode": "218035",
+    "studentId": ""
+  },
+  {
+    "sn": 600,
+    "school": "BOMBO S.S.",
+    "district": "LUWEERO",
+    "emisCode": "5088",
+    "studentId": ""
+  },
+  {
+    "sn": 601,
+    "school": "ST ANDREW KAGGWA SSS",
+    "district": "LUWEERO",
+    "emisCode": "5119",
+    "studentId": ""
+  },
+  {
+    "sn": 602,
+    "school": "LUWEERO SEED SS",
+    "district": "LUWEERO",
+    "emisCode": "218090",
+    "studentId": ""
+  },
+  {
+    "sn": 603,
+    "school": "LUWERO S.S.",
+    "district": "LUWEERO",
+    "emisCode": "5137",
+    "studentId": ""
+  },
+  {
+    "sn": 604,
+    "school": "KALASA COLLEGE",
+    "district": "LUWEERO",
+    "emisCode": "5157",
+    "studentId": ""
+  },
+  {
+    "sn": 605,
+    "school": "ST JOHN'S NANDERE SS",
+    "district": "LUWEERO",
+    "emisCode": "5182",
+    "studentId": ""
+  },
+  {
+    "sn": 606,
+    "school": "NALINYA LWANTALE",
+    "district": "LUWEERO",
+    "emisCode": "20883",
+    "studentId": ""
+  },
+  {
+    "sn": 607,
+    "school": "NDEJJE S.S",
+    "district": "LUWEERO",
+    "emisCode": "20882",
+    "studentId": ""
+  },
+  {
+    "sn": 608,
+    "school": "ST KIZITO KATIKAMU KISULE SS",
+    "district": "LUWEERO",
+    "emisCode": "5210",
+    "studentId": ""
+  },
+  {
+    "sn": 609,
+    "school": "TARGET COMMUNITY COLLEGE",
+    "district": "LUWEERO",
+    "emisCode": "218036",
+    "studentId": ""
+  },
+  {
+    "sn": 610,
+    "school": "ST CLEMENT S.S NKONI",
+    "district": "LWENGO",
+    "emisCode": "228056",
+    "studentId": ""
+  },
+  {
+    "sn": 611,
+    "school": "SSEKE S.S",
+    "district": "LWENGO",
+    "emisCode": "5803",
+    "studentId": ""
+  },
+  {
+    "sn": 612,
+    "school": "ST PAUL KYANUKUZI SS",
+    "district": "LWENGO",
+    "emisCode": "210314",
+    "studentId": ""
+  },
+  {
+    "sn": 613,
+    "school": "NAKATEETE S.S",
+    "district": "LWENGO",
+    "emisCode": "228057",
+    "studentId": ""
+  },
+  {
+    "sn": 614,
+    "school": "NAKYENYI S.S.S",
+    "district": "LWENGO",
+    "emisCode": "5836",
+    "studentId": ""
+  },
+  {
+    "sn": 615,
+    "school": "KAIKOLONGO SEED SECONDARY SCHOOL",
+    "district": "LWENGO",
+    "emisCode": "228021",
+    "studentId": ""
+  },
+  {
+    "sn": 616,
+    "school": "NDAGWE S.S",
+    "district": "LWENGO",
+    "emisCode": "5852",
+    "studentId": ""
+  },
+  {
+    "sn": 617,
+    "school": "ST JOHNS KALIIRO COMP. S.S",
+    "district": "LYANTONDE",
+    "emisCode": "328105",
+    "studentId": ""
+  },
+  {
+    "sn": 618,
+    "school": "KINUUKA SEED S.S",
+    "district": "LYANTONDE",
+    "emisCode": "810000",
+    "studentId": ""
+  },
+  {
+    "sn": 619,
+    "school": "LYANTONDE S.S.S",
+    "district": "LYANTONDE",
+    "emisCode": "9888",
+    "studentId": ""
+  },
+  {
+    "sn": 620,
+    "school": "ST GONZAGA S.S.S",
+    "district": "LYANTONDE",
+    "emisCode": "9893",
+    "studentId": ""
+  },
+  {
+    "sn": 621,
+    "school": "BUBUTU S.S",
+    "district": "MANAFWA",
+    "emisCode": "6083",
+    "studentId": ""
+  },
+  {
+    "sn": 622,
+    "school": "BUGOBERO H.S",
+    "district": "MANAFWA",
+    "emisCode": "6111",
+    "studentId": ""
+  },
+  {
+    "sn": 623,
+    "school": "WABWALA S.S",
+    "district": "MANAFWA",
+    "emisCode": "6118",
+    "studentId": ""
+  },
+  {
+    "sn": 624,
+    "school": "BUKOKHO SEED S.S",
+    "district": "MANAFWA",
+    "emisCode": "6135",
+    "studentId": ""
+  },
+  {
+    "sn": 625,
+    "school": "BUTIRU S.S",
+    "district": "MANAFWA",
+    "emisCode": "6166",
+    "studentId": ""
+  },
+  {
+    "sn": 626,
+    "school": "BUMBO S.S",
+    "district": "MANAFWA",
+    "emisCode": "6199",
+    "studentId": ""
+  },
+  {
+    "sn": 627,
+    "school": "NAMISINDWA S.S",
+    "district": "MANAFWA",
+    "emisCode": "6153",
+    "studentId": ""
+  },
+  {
+    "sn": 628,
+    "school": "KIMALULI HIGH",
+    "district": "MANAFWA",
+    "emisCode": "248009",
+    "studentId": ""
+  },
+  {
+    "sn": 629,
+    "school": "BUTIRU COMP. S.S",
+    "district": "MANAFWA",
+    "emisCode": "248017",
+    "studentId": ""
+  },
+  {
+    "sn": 630,
+    "school": "BUBULO GIRL'S H.S",
+    "district": "MANAFWA",
+    "emisCode": "20073",
+    "studentId": ""
+  },
+  {
+    "sn": 631,
+    "school": "LWAKHAKHA S.S.S",
+    "district": "MANAFWA",
+    "emisCode": "680002",
+    "studentId": ""
+  },
+  {
+    "sn": 632,
+    "school": "ST JOHN COLLEGE MAGALE S.S",
+    "district": "MANAFWA",
+    "emisCode": "6098",
+    "studentId": ""
+  },
+  {
+    "sn": 633,
+    "school": "BUBULO S.S",
+    "district": "MANAFWA",
+    "emisCode": "6177",
+    "studentId": ""
+  },
+  {
+    "sn": 634,
+    "school": "BUWESSWA SEED S.S",
+    "district": "MANAFWA",
+    "emisCode": "680004",
+    "studentId": ""
+  },
+  {
+    "sn": 635,
+    "school": "KIJOMORO S.S",
+    "district": "MARACHA",
+    "emisCode": "572",
+    "studentId": ""
+  },
+  {
+    "sn": 636,
+    "school": "MARACHA SECONDARY SCHOOL",
+    "district": "MARACHA",
+    "emisCode": "577",
+    "studentId": ""
+  },
+  {
+    "sn": 637,
+    "school": "OLEBA S.S",
+    "district": "MARACHA",
+    "emisCode": "587",
+    "studentId": ""
+  },
+  {
+    "sn": 638,
+    "school": "OTRAVU S.S",
+    "district": "MARACHA",
+    "emisCode": "607",
+    "studentId": ""
+  },
+  {
+    "sn": 639,
+    "school": "YIVU S.S",
+    "district": "MARACHA",
+    "emisCode": "611",
+    "studentId": ""
+  },
+  {
+    "sn": 640,
+    "school": "OMBATINI",
+    "district": "MARACHA",
+    "emisCode": "657",
+    "studentId": ""
+  },
+  {
+    "sn": 641,
+    "school": "KIKUNGWE S.S",
+    "district": "MASAKA",
+    "emisCode": "5570",
+    "studentId": ""
+  },
+  {
+    "sn": 642,
+    "school": "ST MAURICE LWAGGULWE S.S.S",
+    "district": "MASAKA",
+    "emisCode": "5574",
+    "studentId": ""
+  },
+  {
+    "sn": 643,
+    "school": "ST ANTHONY S.S KAYUNGA",
+    "district": "MASAKA",
+    "emisCode": "5610",
+    "studentId": ""
+  },
+  {
+    "sn": 644,
+    "school": "KADDUGALA S.S",
+    "district": "MASAKA",
+    "emisCode": "5615",
+    "studentId": ""
+  },
+  {
+    "sn": 645,
+    "school": "MASAKA S.S",
+    "district": "MASAKA",
+    "emisCode": "21049",
+    "studentId": ""
+  },
+  {
+    "sn": 646,
+    "school": "KAKO S.S",
+    "district": "MASAKA",
+    "emisCode": "20996",
+    "studentId": ""
+  },
+  {
+    "sn": 647,
+    "school": "PILIGRIM'S GIRLS S.S BUKULULA",
+    "district": "MASAKA",
+    "emisCode": "21012",
+    "studentId": ""
+  },
+  {
+    "sn": 648,
+    "school": "ST HENRY'S KITOVU",
+    "district": "MASAKA",
+    "emisCode": "5787",
+    "studentId": ""
+  },
+  {
+    "sn": 649,
+    "school": "KIJJABWEMI S.S",
+    "district": "MASAKA MC",
+    "emisCode": "5766",
+    "studentId": ""
+  },
+  {
+    "sn": 650,
+    "school": "KINYARA S.S.S",
+    "district": "MASINDI",
+    "emisCode": "238022",
+    "studentId": ""
+  },
+  {
+    "sn": 651,
+    "school": "BWIJANGA S.S",
+    "district": "MASINDI",
+    "emisCode": "5888",
+    "studentId": ""
+  },
+  {
+    "sn": 652,
+    "school": "IKOBA GIRLS S.S",
+    "district": "MASINDI",
+    "emisCode": "5881",
+    "studentId": ""
+  },
+  {
+    "sn": 653,
+    "school": "ST THERESA GIRLS S S NAYMIGISA",
+    "district": "MASINDI",
+    "emisCode": "5949",
+    "studentId": ""
+  },
+  {
+    "sn": 654,
+    "school": "KABALEGA S.S",
+    "district": "MASINDI",
+    "emisCode": "21103",
+    "studentId": ""
+  },
+  {
+    "sn": 655,
+    "school": "ST PAUL'S S.S PAKANYI",
+    "district": "MASINDI",
+    "emisCode": "5972",
+    "studentId": ""
+  },
+  {
+    "sn": 656,
+    "school": "KIYUYA SEED S.S",
+    "district": "MASINDI",
+    "emisCode": "238026",
+    "studentId": ""
+  },
+  {
+    "sn": 657,
+    "school": "MASINDI S.S.S",
+    "district": "MASINDI MC",
+    "emisCode": "5958",
+    "studentId": ""
+  },
+  {
+    "sn": 658,
+    "school": "MASINDI ARMY",
+    "district": "MASINDI MC",
+    "emisCode": "5963",
+    "studentId": ""
+  },
+  {
+    "sn": 659,
+    "school": "NYANGAHYA COMMUNITY S.S",
+    "district": "MASINDI MC",
+    "emisCode": "238027",
+    "studentId": ""
+  },
+  {
+    "sn": 660,
+    "school": "WAITAMBOGWE S.S",
+    "district": "MAYUGE",
+    "emisCode": "1770",
+    "studentId": ""
+  },
+  {
+    "sn": 661,
+    "school": "KIGANDALO S.S.S",
+    "district": "MAYUGE",
+    "emisCode": "1844",
+    "studentId": ""
+  },
+  {
+    "sn": 662,
+    "school": "BUKABOOLI SEED SS",
+    "district": "MAYUGE",
+    "emisCode": "",
+    "studentId": ""
+  },
+  {
+    "sn": 663,
+    "school": "KALUBA H.S",
+    "district": "MAYUGE",
+    "emisCode": "1855",
+    "studentId": ""
+  },
+  {
+    "sn": 664,
+    "school": "ST JOHN BUWAAYA S.S.S",
+    "district": "MAYUGE",
+    "emisCode": "508013",
+    "studentId": ""
+  },
+  {
+    "sn": 665,
+    "school": "MALONGO S.S",
+    "district": "MAYUGE",
+    "emisCode": "508024",
+    "studentId": ""
+  },
+  {
+    "sn": 666,
+    "school": "BUNYA S.S",
+    "district": "MAYUGE",
+    "emisCode": "1811",
+    "studentId": ""
+  },
+  {
+    "sn": 667,
+    "school": "WANALE SEC .SCH",
+    "district": "MBALE",
+    "emisCode": "6508",
+    "studentId": ""
+  },
+  {
+    "sn": 668,
+    "school": "BUFUMBO SEC.SCH.",
+    "district": "MBALE",
+    "emisCode": "6396",
+    "studentId": ""
+  },
+  {
+    "sn": 669,
+    "school": "MULATSI SEC.SCH",
+    "district": "MBALE",
+    "emisCode": "6427",
+    "studentId": ""
+  },
+  {
+    "sn": 670,
+    "school": "BUKONDE SEC. SCH.",
+    "district": "MBALE",
+    "emisCode": "6476",
+    "studentId": ""
+  },
+  {
+    "sn": 671,
+    "school": "BUNGOKHO SEC.SCH",
+    "district": "MBALE",
+    "emisCode": "6404",
+    "studentId": ""
+  },
+  {
+    "sn": 672,
+    "school": "BUSANO SEC .SCH",
+    "district": "MBALE",
+    "emisCode": "248006",
+    "studentId": ""
+  },
+  {
+    "sn": 673,
+    "school": "MUSESE SEC.SCHOOL",
+    "district": "MBALE",
+    "emisCode": "6446",
+    "studentId": ""
+  },
+  {
+    "sn": 674,
+    "school": "BUSIU SEC.SCH.",
+    "district": "MBALE",
+    "emisCode": "6437",
+    "studentId": ""
+  },
+  {
+    "sn": 675,
+    "school": "MBALE SCHOOL FOR THE DEAF",
+    "district": "MBALE",
+    "emisCode": "248075",
+    "studentId": ""
+  },
+  {
+    "sn": 676,
+    "school": "NABUMALI H S",
+    "district": "MBALE",
+    "emisCode": "20101",
+    "studentId": ""
+  },
+  {
+    "sn": 677,
+    "school": "MAKHAI .S.S",
+    "district": "MBALE",
+    "emisCode": "0",
+    "studentId": ""
+  },
+  {
+    "sn": 678,
+    "school": "NAKALOKE S.S",
+    "district": "MBALE",
+    "emisCode": "248013",
+    "studentId": ""
+  },
+  {
+    "sn": 679,
+    "school": "NYONDO SS",
+    "district": "MBALE",
+    "emisCode": "6461",
+    "studentId": ""
+  },
+  {
+    "sn": 680,
+    "school": "NABUMALI SEC.SCH",
+    "district": "MBALE",
+    "emisCode": "6452",
+    "studentId": ""
+  },
+  {
+    "sn": 681,
+    "school": "MBALE S.S",
+    "district": "MBALE",
+    "emisCode": "6614",
+    "studentId": ""
+  },
+  {
+    "sn": 682,
+    "school": "NKOMA SS.",
+    "district": "MBALE MC",
+    "emisCode": "6588",
+    "studentId": ""
+  },
+  {
+    "sn": 683,
+    "school": "MBALE HIGH SCHOOL",
+    "district": "MBALE MC",
+    "emisCode": "6587",
+    "studentId": ""
+  },
+  {
+    "sn": 684,
+    "school": "ST PAUL'S SEED SS KAGONGI",
+    "district": "MBARARA",
+    "emisCode": "258016",
+    "studentId": ""
+  },
+  {
+    "sn": 685,
+    "school": "NOMBE SS",
+    "district": "MBARARA",
+    "emisCode": "6934",
+    "studentId": ""
+  },
+  {
+    "sn": 686,
+    "school": "RWANTSINGA HIGH SCHOOL",
+    "district": "MBARARA",
+    "emisCode": "6944",
+    "studentId": ""
+  },
+  {
+    "sn": 687,
+    "school": "ST ANDREW'S RUBINDI SS",
+    "district": "MBARARA",
+    "emisCode": "6969",
+    "studentId": ""
+  },
+  {
+    "sn": 688,
+    "school": "RUTOOMA SS",
+    "district": "MBARARA",
+    "emisCode": "6982",
+    "studentId": ""
+  },
+  {
+    "sn": 689,
+    "school": "KASHAKA GIRLS",
+    "district": "MBARARA",
+    "emisCode": "20236",
+    "studentId": ""
+  },
+  {
+    "sn": 690,
+    "school": "RUSHANJE GIRLS",
+    "district": "MBARARA",
+    "emisCode": "21599",
+    "studentId": ""
+  },
+  {
+    "sn": 691,
+    "school": "MBARARA HIGH SCHOOL",
+    "district": "MBARARA",
+    "emisCode": "21579",
+    "studentId": ""
+  },
+  {
+    "sn": 692,
+    "school": "NTARE SCHOOL",
+    "district": "MBARARA",
+    "emisCode": "21572",
+    "studentId": ""
+  },
+  {
+    "sn": 693,
+    "school": "MARY'S HILL HIGH",
+    "district": "MBARARA",
+    "emisCode": "21585",
+    "studentId": ""
+  },
+  {
+    "sn": 694,
+    "school": "BUGAMBA SSS",
+    "district": "MBARARA",
+    "emisCode": "258022",
+    "studentId": ""
+  },
+  {
+    "sn": 695,
+    "school": "MWIZI SSS",
+    "district": "MBARARA",
+    "emisCode": "7213",
+    "studentId": ""
+  },
+  {
+    "sn": 696,
+    "school": "LAKI HIGH SCHOOL BUJAGA",
+    "district": "MBARARA",
+    "emisCode": "",
+    "studentId": ""
+  },
+  {
+    "sn": 697,
+    "school": "BUJAGA S.S",
+    "district": "MBARARA",
+    "emisCode": "21605",
+    "studentId": ""
+  },
+  {
+    "sn": 698,
+    "school": "NYAKAYOJO SS",
+    "district": "MBARARA",
+    "emisCode": "7255",
+    "studentId": ""
+  },
+  {
+    "sn": 699,
+    "school": "ST PETER KATUKURU SS",
+    "district": "MBARARA",
+    "emisCode": "7249",
+    "studentId": ""
+  },
+  {
+    "sn": 700,
+    "school": "KINONI GIRLS",
+    "district": "MBARARA",
+    "emisCode": "485026",
+    "studentId": ""
+  },
+  {
+    "sn": 701,
+    "school": "MBARARA ARMY BOARDING SS",
+    "district": "MBARARA MC",
+    "emisCode": "258135",
+    "studentId": ""
+  },
+  {
+    "sn": 702,
+    "school": "MBARARA SS",
+    "district": "MBARARA MC",
+    "emisCode": "7067",
+    "studentId": ""
+  },
+  {
+    "sn": 703,
+    "school": "NYAMITANGA SS",
+    "district": "MBARARA MC",
+    "emisCode": "7094",
+    "studentId": ""
+  },
+  {
+    "sn": 704,
+    "school": "MAHUNGYE S.S",
+    "district": "MITOOMA",
+    "emisCode": "1087",
+    "studentId": ""
+  },
+  {
+    "sn": 705,
+    "school": "KIGARAMA MIXED S.S",
+    "district": "MITOOMA",
+    "emisCode": "1091",
+    "studentId": ""
+  },
+  {
+    "sn": 706,
+    "school": "KANYABWANGA S.S",
+    "district": "MITOOMA",
+    "emisCode": "1139",
+    "studentId": ""
+  },
+  {
+    "sn": 707,
+    "school": "KASHENSHERO GIRLS S.S",
+    "district": "MITOOMA",
+    "emisCode": "1122",
+    "studentId": ""
+  },
+  {
+    "sn": 708,
+    "school": "BUBANGIZI S.S.S",
+    "district": "MITOOMA",
+    "emisCode": "1130",
+    "studentId": ""
+  },
+  {
+    "sn": 709,
+    "school": "NKINGA VOC. S.S.S",
+    "district": "MITOOMA",
+    "emisCode": "58006",
+    "studentId": ""
+  },
+  {
+    "sn": 710,
+    "school": "RUHINDA S.S",
+    "district": "MITOOMA",
+    "emisCode": "1169",
+    "studentId": ""
+  },
+  {
+    "sn": 711,
+    "school": "ST NOAH S.S MUTARA",
+    "district": "MITOOMA",
+    "emisCode": "1173",
+    "studentId": ""
+  },
+  {
+    "sn": 712,
+    "school": "NYAKISHOJWA S.S",
+    "district": "MITOOMA",
+    "emisCode": "1108",
+    "studentId": ""
+  },
+  {
+    "sn": 713,
+    "school": "ST KIZITO SSS BANDA",
+    "district": "MITYANA",
+    "emisCode": "8467",
+    "studentId": ""
+  },
+  {
+    "sn": 714,
+    "school": "KIGGWA S.S.S",
+    "district": "MITYANA",
+    "emisCode": "8440",
+    "studentId": ""
+  },
+  {
+    "sn": 715,
+    "school": "ST JOSEPH S.S KAKINDU",
+    "district": "MITYANA",
+    "emisCode": "790022",
+    "studentId": ""
+  },
+  {
+    "sn": 716,
+    "school": "BUJUBI S.S",
+    "district": "MITYANA",
+    "emisCode": "8474",
+    "studentId": ""
+  },
+  {
+    "sn": 717,
+    "school": "KIWAWU S.S.S",
+    "district": "MITYANA",
+    "emisCode": "8490",
+    "studentId": ""
+  },
+  {
+    "sn": 718,
+    "school": "NAMUTAMBA SEC SCHOOL",
+    "district": "MITYANA",
+    "emisCode": "8754",
+    "studentId": ""
+  },
+  {
+    "sn": 719,
+    "school": "NAAMA S.S",
+    "district": "MITYANA",
+    "emisCode": "8769",
+    "studentId": ""
+  },
+  {
+    "sn": 720,
+    "school": "KALANGAALO S.S",
+    "district": "MITYANA",
+    "emisCode": "8728",
+    "studentId": ""
+  },
+  {
+    "sn": 721,
+    "school": "NAKWAYA S.S",
+    "district": "MITYANA",
+    "emisCode": "8804",
+    "studentId": ""
+  },
+  {
+    "sn": 722,
+    "school": "MITYANA S.S",
+    "district": "MITYANA",
+    "emisCode": "21393",
+    "studentId": ""
+  },
+  {
+    "sn": 723,
+    "school": "SEKANYONYI SSS",
+    "district": "MITYANA",
+    "emisCode": "8852",
+    "studentId": ""
+  },
+  {
+    "sn": 724,
+    "school": "NADUNGET SEED S.S",
+    "district": "MOROTO",
+    "emisCode": "268002",
+    "studentId": ""
+  },
+  {
+    "sn": 725,
+    "school": "MOROTO HIGH SCHOOL",
+    "district": "MOROTO MC",
+    "emisCode": "7342",
+    "studentId": ""
+  },
+  {
+    "sn": 726,
+    "school": "OBONGI SS",
+    "district": "MOYO",
+    "emisCode": "7367",
+    "studentId": ""
+  },
+  {
+    "sn": 727,
+    "school": "ITULA SS",
+    "district": "MOYO",
+    "emisCode": "7387",
+    "studentId": ""
+  },
+  {
+    "sn": 728,
+    "school": "LAROPI SEED SS",
+    "district": "MOYO",
+    "emisCode": "278004",
+    "studentId": ""
+  },
+  {
+    "sn": 729,
+    "school": "LEFORI SS",
+    "district": "MOYO",
+    "emisCode": "7431",
+    "studentId": ""
+  },
+  {
+    "sn": 730,
+    "school": "METU SS",
+    "district": "MOYO",
+    "emisCode": "7404",
+    "studentId": ""
+  },
+  {
+    "sn": 731,
+    "school": "MOYO SS",
+    "district": "MOYO",
+    "emisCode": "7425",
+    "studentId": ""
+  },
+  {
+    "sn": 732,
+    "school": "BULO PARENTS",
+    "district": "MPIGI",
+    "emisCode": "21175",
+    "studentId": ""
+  },
+  {
+    "sn": 733,
+    "school": "GOMBE S.S",
+    "district": "MPIGI",
+    "emisCode": "21189",
+    "studentId": ""
+  },
+  {
+    "sn": 734,
+    "school": "KIBIBI S.S",
+    "district": "MPIGI",
+    "emisCode": "484128",
+    "studentId": ""
+  },
+  {
+    "sn": 735,
+    "school": "ST MARK SSS KAMENGO",
+    "district": "MPIGI",
+    "emisCode": "8328",
+    "studentId": ""
+  },
+  {
+    "sn": 736,
+    "school": "ST MARIA GORETTI KATENDE",
+    "district": "MPIGI",
+    "emisCode": "21236",
+    "studentId": ""
+  },
+  {
+    "sn": 737,
+    "school": "CARDINAL NSUBUGA S.S.S KITAKYUSA",
+    "district": "MPIGI",
+    "emisCode": "308060",
+    "studentId": ""
+  },
+  {
+    "sn": 738,
+    "school": "KIBUUKA MEMORIAL S.S.S",
+    "district": "MPIGI",
+    "emisCode": "8391",
+    "studentId": ""
+  },
+  {
+    "sn": 739,
+    "school": "BULAMU SEED SEC.SCH.",
+    "district": "MPIGI",
+    "emisCode": "288123",
+    "studentId": ""
+  },
+  {
+    "sn": 740,
+    "school": "ST PHILLIPS EQUATORIAL SEC SCH.NABUSANKE",
+    "district": "MPIGI",
+    "emisCode": "8425",
+    "studentId": ""
+  },
+  {
+    "sn": 741,
+    "school": "ST BALIKUDDEMBE S.S MITALA MARIA",
+    "district": "MPIGI",
+    "emisCode": "21223",
+    "studentId": ""
+  },
+  {
+    "sn": 742,
+    "school": "ST MARY'S NKOZI S.S",
+    "district": "MPIGI",
+    "emisCode": "21258",
+    "studentId": ""
+  },
+  {
+    "sn": 743,
+    "school": "BAGEZZA SEED SS",
+    "district": "MUBENDE",
+    "emisCode": "298046",
+    "studentId": ""
+  },
+  {
+    "sn": 744,
+    "school": "BUTOLOOGO SEED SS",
+    "district": "MUBENDE",
+    "emisCode": "",
+    "studentId": ""
+  },
+  {
+    "sn": 745,
+    "school": "KITENGA SS",
+    "district": "MUBENDE",
+    "emisCode": "8567",
+    "studentId": ""
+  },
+  {
+    "sn": 746,
+    "school": "KIYUNI SS",
+    "district": "MUBENDE",
+    "emisCode": "8576",
+    "studentId": ""
+  },
+  {
+    "sn": 747,
+    "school": "ST ANDREW KAGGWA MADUDU SS",
+    "district": "MUBENDE",
+    "emisCode": "8592",
+    "studentId": ""
+  },
+  {
+    "sn": 748,
+    "school": "KASENYI SS",
+    "district": "MUBENDE",
+    "emisCode": "8602",
+    "studentId": ""
+  },
+  {
+    "sn": 749,
+    "school": "MUBENDE ARMY SS",
+    "district": "MUBENDE",
+    "emisCode": "2980062",
+    "studentId": ""
+  },
+  {
+    "sn": 750,
+    "school": "MUBENDE LIGHT SSS",
+    "district": "MUBENDE",
+    "emisCode": "8510",
+    "studentId": ""
+  },
+  {
+    "sn": 751,
+    "school": "KASAMBYA PARENTS",
+    "district": "MUBENDE",
+    "emisCode": "298016",
+    "studentId": ""
+  },
+  {
+    "sn": 752,
+    "school": "NABINGOOLA PUBLIC SCHOOL",
+    "district": "MUBENDE",
+    "emisCode": "298003",
+    "studentId": ""
+  },
+  {
+    "sn": 753,
+    "school": "KABBO SEED SS",
+    "district": "MUBENDE",
+    "emisCode": "",
+    "studentId": ""
+  },
+  {
+    "sn": 754,
+    "school": "BUKUYA SS",
+    "district": "MUBENDE",
+    "emisCode": "8613",
+    "studentId": ""
+  },
+  {
+    "sn": 755,
+    "school": "KALWANA SS",
+    "district": "MUBENDE",
+    "emisCode": "298014",
+    "studentId": ""
+  },
+  {
+    "sn": 756,
+    "school": "ST CHARLES LWANGA LWANGIRI SS",
+    "district": "MUBENDE",
+    "emisCode": "298010",
+    "studentId": ""
+  },
+  {
+    "sn": 757,
+    "school": "KASSANDA SS",
+    "district": "MUBENDE",
+    "emisCode": "8655",
+    "studentId": ""
+  },
+  {
+    "sn": 758,
+    "school": "ST MATIA MULUMBA MIREMBE-MARIA SS",
+    "district": "MUBENDE",
+    "emisCode": "298097",
+    "studentId": ""
+  },
+  {
+    "sn": 759,
+    "school": "ST MUGAGA SS KIGANDA",
+    "district": "MUBENDE",
+    "emisCode": "8686",
+    "studentId": ""
+  },
+  {
+    "sn": 760,
+    "school": "KAKUNGUBE SS",
+    "district": "MUBENDE",
+    "emisCode": "8711",
+    "studentId": ""
+  },
+  {
+    "sn": 761,
+    "school": "MYANZI SS",
+    "district": "MUBENDE",
+    "emisCode": "8714",
+    "studentId": ""
+  },
+  {
+    "sn": 762,
+    "school": "ST CHARLES LWANGA SS",
+    "district": "MUKONO",
+    "emisCode": "290169",
+    "studentId": ""
+  },
+  {
+    "sn": 763,
+    "school": "KKOME SEED S.S",
+    "district": "MUKONO",
+    "emisCode": "290343",
+    "studentId": ""
+  },
+  {
+    "sn": 764,
+    "school": "NAMASUMBI MOSLEM SCH",
+    "district": "MUKONO",
+    "emisCode": "9240",
+    "studentId": ""
+  },
+  {
+    "sn": 765,
+    "school": "MT. ST. MARY'S NAMAGUNGA",
+    "district": "MUKONO",
+    "emisCode": "21659",
+    "studentId": ""
+  },
+  {
+    "sn": 766,
+    "school": "NAMAKWA S.S",
+    "district": "MUKONO",
+    "emisCode": "9332",
+    "studentId": ""
+  },
+  {
+    "sn": 767,
+    "school": "SEETA COLLEGE",
+    "district": "MUKONO",
+    "emisCode": "9351",
+    "studentId": ""
+  },
+  {
+    "sn": 768,
+    "school": "SIR APOLLO KAGGWA S.S",
+    "district": "MUKONO",
+    "emisCode": "9346",
+    "studentId": ""
+  },
+  {
+    "sn": 769,
+    "school": "KISOWERA S.S.S",
+    "district": "MUKONO",
+    "emisCode": "9269",
+    "studentId": ""
+  },
+  {
+    "sn": 770,
+    "school": "KOJJA S.S.S",
+    "district": "MUKONO",
+    "emisCode": "9387",
+    "studentId": ""
+  },
+  {
+    "sn": 771,
+    "school": "KAMDA COMMUNITY S.S",
+    "district": "MUKONO",
+    "emisCode": "308058",
+    "studentId": ""
+  },
+  {
+    "sn": 772,
+    "school": "MPUNGE SEED SS",
+    "district": "MUKONO",
+    "emisCode": "0",
+    "studentId": ""
+  },
+  {
+    "sn": 773,
+    "school": "KASANA SS & VOC SCH",
+    "district": "MUKONO",
+    "emisCode": "308050",
+    "studentId": ""
+  },
+  {
+    "sn": 774,
+    "school": "KASAWO S.S.S",
+    "district": "MUKONO",
+    "emisCode": "9425",
+    "studentId": ""
+  },
+  {
+    "sn": 775,
+    "school": "NAKANYONYI S.S.S",
+    "district": "MUKONO",
+    "emisCode": "9472",
+    "studentId": ""
+  },
+  {
+    "sn": 776,
+    "school": "NAMATABA S.S",
+    "district": "MUKONO",
+    "emisCode": "9488",
+    "studentId": ""
+  },
+  {
+    "sn": 777,
+    "school": "ST KIZITO S.S NAKIBANO",
+    "district": "MUKONO",
+    "emisCode": "9483",
+    "studentId": ""
+  },
+  {
+    "sn": 778,
+    "school": "NAMUGANGA S.S.S",
+    "district": "MUKONO",
+    "emisCode": "9519",
+    "studentId": ""
+  },
+  {
+    "sn": 779,
+    "school": "B.L.K MUWONGE NTUNDA",
+    "district": "MUKONO",
+    "emisCode": "9530",
+    "studentId": ""
+  },
+  {
+    "sn": 780,
+    "school": "BISHOPS MUKONO",
+    "district": "MUKONO MC",
+    "emisCode": "21541",
+    "studentId": ""
+  },
+  {
+    "sn": 781,
+    "school": "NAMILYANGO COLLEGE",
+    "district": "MUKONO MC",
+    "emisCode": "9219",
+    "studentId": ""
+  },
+  {
+    "sn": 782,
+    "school": "MUKONO H.S",
+    "district": "MUKONO MC",
+    "emisCode": "9294",
+    "studentId": ""
+  },
+  {
+    "sn": 783,
+    "school": "NAKAPIRIPIRIT SSS",
+    "district": "NAKAPIRIPIRIT",
+    "emisCode": "520037",
+    "studentId": ""
+  },
+  {
+    "sn": 784,
+    "school": "NAMALU SS",
+    "district": "NAKAPIRIPIRIT",
+    "emisCode": "570001",
+    "studentId": ""
+  },
+  {
+    "sn": 785,
+    "school": "ST KIZITO SS LORENGEDWAT",
+    "district": "NAKAPIRIPIRIT",
+    "emisCode": "570003",
+    "studentId": ""
+  },
+  {
+    "sn": 786,
+    "school": "ARENGESIEP SSS",
+    "district": "NAKAPIRIPIRIT",
+    "emisCode": "7351",
+    "studentId": ""
+  },
+  {
+    "sn": 787,
+    "school": "KASANGOMBE S.S",
+    "district": "NAKASEKE",
+    "emisCode": "218042",
+    "studentId": ""
+  },
+  {
+    "sn": 788,
+    "school": "KAPEEKA S.S",
+    "district": "NAKASEKE",
+    "emisCode": "5240",
+    "studentId": ""
+  },
+  {
+    "sn": 789,
+    "school": "KIWOKO S.S",
+    "district": "NAKASEKE",
+    "emisCode": "218004",
+    "studentId": ""
+  },
+  {
+    "sn": 790,
+    "school": "KINYOGOGA SEED S.S",
+    "district": "NAKASEKE",
+    "emisCode": "650006",
+    "studentId": ""
+  },
+  {
+    "sn": 791,
+    "school": "NGOMA SS",
+    "district": "NAKASEKE",
+    "emisCode": "5302",
+    "studentId": ""
+  },
+  {
+    "sn": 792,
+    "school": "KIJAGUZO S.S",
+    "district": "NAKASEKE",
+    "emisCode": "5345",
+    "studentId": ""
+  },
+  {
+    "sn": 793,
+    "school": "KALOKE CHRISTIAN HIGH SCHOOL",
+    "district": "NAKASEKE",
+    "emisCode": "218009",
+    "studentId": ""
+  },
+  {
+    "sn": 794,
+    "school": "KATALEKAMMESE MODERN SS",
+    "district": "NAKASEKE",
+    "emisCode": "5690012",
+    "studentId": ""
+  },
+  {
+    "sn": 795,
+    "school": "MIGYERA UWESO S.S",
+    "district": "NAKASONGOLA",
+    "emisCode": "458014",
+    "studentId": ""
+  },
+  {
+    "sn": 796,
+    "school": "KAKOOGE S.S.S",
+    "district": "NAKASONGOLA",
+    "emisCode": "12574",
+    "studentId": ""
+  },
+  {
+    "sn": 797,
+    "school": "KALONGO S.S",
+    "district": "NAKASONGOLA",
+    "emisCode": "458013",
+    "studentId": ""
+  },
+  {
+    "sn": 798,
+    "school": "LWABIYATA SEED SS",
+    "district": "NAKASONGOLA",
+    "emisCode": "458019",
+    "studentId": ""
+  },
+  {
+    "sn": 799,
+    "school": "NAKASONGOLA ARMY S.S",
+    "district": "NAKASONGOLA",
+    "emisCode": "12673",
+    "studentId": ""
+  },
+  {
+    "sn": 800,
+    "school": "KISAALIZI S.S",
+    "district": "NAKASONGOLA",
+    "emisCode": "12628",
+    "studentId": ""
+  },
+  {
+    "sn": 801,
+    "school": "ST JOSEPH'S VOCATIONAL HIGH SCH.NAKASONGOLA",
+    "district": "NAKASONGOLA",
+    "emisCode": "458020",
+    "studentId": ""
+  },
+  {
+    "sn": 802,
+    "school": "NAKASONGOLA S.S.",
+    "district": "NAKASONGOLA",
+    "emisCode": "12682",
+    "studentId": ""
+  },
+  {
+    "sn": 803,
+    "school": "BANDA S.S",
+    "district": "NAMAYINGO",
+    "emisCode": "12083",
+    "studentId": ""
+  },
+  {
+    "sn": 804,
+    "school": "BUSWALE S.S",
+    "district": "NAMAYINGO",
+    "emisCode": "12129",
+    "studentId": ""
+  },
+  {
+    "sn": 805,
+    "school": "ST PHILIP'SSS LWANGOSIA",
+    "district": "NAMAYINGO",
+    "emisCode": "12180",
+    "studentId": ""
+  },
+  {
+    "sn": 806,
+    "school": "SIGULU SEED S.S",
+    "district": "NAMAYINGO",
+    "emisCode": "428135",
+    "studentId": ""
+  },
+  {
+    "sn": 807,
+    "school": "BUGOBI H.S",
+    "district": "NAMUTUMBA",
+    "emisCode": "1892",
+    "studentId": ""
+  },
+  {
+    "sn": 808,
+    "school": "IVUKULA S.S",
+    "district": "NAMUTUMBA",
+    "emisCode": "790004",
+    "studentId": ""
+  },
+  {
+    "sn": 809,
+    "school": "ST MATHIAS MAGADA S.S",
+    "district": "NAMUTUMBA",
+    "emisCode": "88066",
+    "studentId": ""
+  },
+  {
+    "sn": 810,
+    "school": "KISIKI COLLEGE NAMUTUMBA",
+    "district": "NAMUTUMBA",
+    "emisCode": "1962",
+    "studentId": ""
+  },
+  {
+    "sn": 811,
+    "school": "BUKONTE SEED S.S",
+    "district": "NAMUTUMBA",
+    "emisCode": "890001",
+    "studentId": ""
+  },
+  {
+    "sn": 812,
+    "school": "ST ANDREWS SS LOTOME",
+    "district": "NAPAK",
+    "emisCode": "268003",
+    "studentId": ""
+  },
+  {
+    "sn": 813,
+    "school": "KANGOLE GIRLS' S.S.S",
+    "district": "NAPAK",
+    "emisCode": "7305",
+    "studentId": ""
+  },
+  {
+    "sn": 814,
+    "school": "PAKWACH SS",
+    "district": "NEBBI",
+    "emisCode": "9705",
+    "studentId": ""
+  },
+  {
+    "sn": 815,
+    "school": "PANYANGO SS",
+    "district": "NEBBI",
+    "emisCode": "9670",
+    "studentId": ""
+  },
+  {
+    "sn": 816,
+    "school": "OGENDA GIRLS SCHOOL",
+    "district": "NEBBI",
+    "emisCode": "9669",
+    "studentId": ""
+  },
+  {
+    "sn": 817,
+    "school": "PANYIMUR SS",
+    "district": "NEBBI",
+    "emisCode": "318000",
+    "studentId": ""
+  },
+  {
+    "sn": 818,
+    "school": "ST ALOYSIUS COLLEGE NYAPEA",
+    "district": "NEBBI",
+    "emisCode": "21687",
+    "studentId": ""
+  },
+  {
+    "sn": 819,
+    "school": "AKWORO SS",
+    "district": "NEBBI",
+    "emisCode": "318001",
+    "studentId": ""
+  },
+  {
+    "sn": 820,
+    "school": "ERUSSI SS",
+    "district": "NEBBI",
+    "emisCode": "9806",
+    "studentId": ""
+  },
+  {
+    "sn": 821,
+    "school": "URINGI SECONDARY SCHOOL",
+    "district": "NEBBI",
+    "emisCode": "2172",
+    "studentId": ""
+  },
+  {
+    "sn": 822,
+    "school": "NEBBI TOWN SS",
+    "district": "NEBBI",
+    "emisCode": "9830",
+    "studentId": ""
+  },
+  {
+    "sn": 823,
+    "school": "ANGAL SS",
+    "district": "NEBBI",
+    "emisCode": "9857",
+    "studentId": ""
+  },
+  {
+    "sn": 824,
+    "school": "PAROMBO SS",
+    "district": "NEBBI",
+    "emisCode": "9869",
+    "studentId": ""
+  },
+  {
+    "sn": 825,
+    "school": "OKAPEL HIGH SCH.",
+    "district": "NGORA",
+    "emisCode": "4689",
+    "studentId": ""
+  },
+  {
+    "sn": 826,
+    "school": "KOBWIN S.S.S",
+    "district": "NGORA",
+    "emisCode": "4700",
+    "studentId": ""
+  },
+  {
+    "sn": 827,
+    "school": "MUKURA MEM.S.S.S",
+    "district": "NGORA",
+    "emisCode": "4715",
+    "studentId": ""
+  },
+  {
+    "sn": 828,
+    "school": "NGORA H.S",
+    "district": "NGORA",
+    "emisCode": "4726",
+    "studentId": ""
+  },
+  {
+    "sn": 829,
+    "school": "NGORA GIRLS' S.S",
+    "district": "NGORA",
+    "emisCode": "4725",
+    "studentId": ""
+  },
+  {
+    "sn": 830,
+    "school": "KARUGUTU S.S",
+    "district": "NTOROKO",
+    "emisCode": "30052",
+    "studentId": ""
+  },
+  {
+    "sn": 831,
+    "school": "RWEBISENGO S.S",
+    "district": "NTOROKO",
+    "emisCode": "48003",
+    "studentId": ""
+  },
+  {
+    "sn": 832,
+    "school": "KAGAMBA SS",
+    "district": "NTUNGAMO",
+    "emisCode": "11789",
+    "studentId": ""
+  },
+  {
+    "sn": 833,
+    "school": "MUNTUYERA H S KITUNGA",
+    "district": "NTUNGAMO",
+    "emisCode": "22197",
+    "studentId": ""
+  },
+  {
+    "sn": 834,
+    "school": "BWONGYERA GIRLS",
+    "district": "NTUNGAMO",
+    "emisCode": "22183",
+    "studentId": ""
+  },
+  {
+    "sn": 835,
+    "school": "RUHANGA SDA SS",
+    "district": "NTUNGAMO",
+    "emisCode": "7203",
+    "studentId": ""
+  },
+  {
+    "sn": 836,
+    "school": "NYAKYERA SS",
+    "district": "NTUNGAMO",
+    "emisCode": "408005",
+    "studentId": ""
+  },
+  {
+    "sn": 837,
+    "school": "RUHAAMA SS",
+    "district": "NTUNGAMO",
+    "emisCode": "11880",
+    "studentId": ""
+  },
+  {
+    "sn": 838,
+    "school": "RUKONI SSS",
+    "district": "NTUNGAMO",
+    "emisCode": "11894",
+    "studentId": ""
+  },
+  {
+    "sn": 839,
+    "school": "ST PETER'S SSS RWERA",
+    "district": "NTUNGAMO",
+    "emisCode": "11912",
+    "studentId": ""
+  },
+  {
+    "sn": 840,
+    "school": "RWEIKINIRO S S",
+    "district": "NTUNGAMO",
+    "emisCode": "11918",
+    "studentId": ""
+  },
+  {
+    "sn": 841,
+    "school": "ST PAUL'S HIGH SCHOOL RUSHOOKA",
+    "district": "NTUNGAMO",
+    "emisCode": "11948",
+    "studentId": ""
+  },
+  {
+    "sn": 842,
+    "school": "RWAMANYONYI SS",
+    "district": "NTUNGAMO",
+    "emisCode": "11949",
+    "studentId": ""
+  },
+  {
+    "sn": 843,
+    "school": "KIBATSI SS",
+    "district": "NTUNGAMO",
+    "emisCode": "0",
+    "studentId": ""
+  },
+  {
+    "sn": 844,
+    "school": "KABEZI SEED SS",
+    "district": "NTUNGAMO",
+    "emisCode": "408040",
+    "studentId": ""
+  },
+  {
+    "sn": 845,
+    "school": "RUBAARE SSS",
+    "district": "NTUNGAMO",
+    "emisCode": "11971",
+    "studentId": ""
+  },
+  {
+    "sn": 846,
+    "school": "RUYONZA SEED SECONDARY SCHOOL",
+    "district": "NTUNGAMO",
+    "emisCode": "390034",
+    "studentId": ""
+  },
+  {
+    "sn": 847,
+    "school": "RUGARAMA SS",
+    "district": "NTUNGAMO",
+    "emisCode": "11974",
+    "studentId": ""
+  },
+  {
+    "sn": 848,
+    "school": "KYAMATE SS",
+    "district": "NTUNGAMO MC",
+    "emisCode": "11931",
+    "studentId": ""
+  },
+  {
+    "sn": 849,
+    "school": "MURIISA SSS",
+    "district": "NTUNGAMO MC",
+    "emisCode": "11844",
+    "studentId": ""
+  },
+  {
+    "sn": 850,
+    "school": "ALERO SS",
+    "district": "NWOYA",
+    "emisCode": "",
+    "studentId": ""
+  },
+  {
+    "sn": 851,
+    "school": "POPE PAUL VI ANAKA",
+    "district": "NWOYA",
+    "emisCode": "720000",
+    "studentId": ""
+  },
+  {
+    "sn": 852,
+    "school": "KOCH GOMA SS",
+    "district": "NWOYA",
+    "emisCode": "1468",
+    "studentId": ""
+  },
+  {
+    "sn": 853,
+    "school": "ADWARI SS",
+    "district": "OTUKE",
+    "emisCode": "5048",
+    "studentId": ""
+  },
+  {
+    "sn": 854,
+    "school": "OKWANG SS",
+    "district": "OTUKE",
+    "emisCode": "5055",
+    "studentId": ""
+  },
+  {
+    "sn": 855,
+    "school": "OTUKE SS",
+    "district": "OTUKE",
+    "emisCode": "5065",
+    "studentId": ""
+  },
+  {
+    "sn": 856,
+    "school": "ORUM SS",
+    "district": "OTUKE",
+    "emisCode": "5072",
+    "studentId": ""
+  },
+  {
+    "sn": 857,
+    "school": "ABUDALA ANYURU MEM",
+    "district": "OYAM",
+    "emisCode": "183",
+    "studentId": ""
+  },
+  {
+    "sn": 858,
+    "school": "DR ORYANG S.S",
+    "district": "OYAM",
+    "emisCode": "246",
+    "studentId": ""
+  },
+  {
+    "sn": 859,
+    "school": "AMWA COMP S.S",
+    "district": "OYAM",
+    "emisCode": "28005",
+    "studentId": ""
+  },
+  {
+    "sn": 860,
+    "school": "NGAI S.S",
+    "district": "OYAM",
+    "emisCode": "262",
+    "studentId": ""
+  },
+  {
+    "sn": 861,
+    "school": "OTWAL S.S",
+    "district": "OYAM",
+    "emisCode": "281",
+    "studentId": ""
+  },
+  {
+    "sn": 862,
+    "school": "ACABAS S.S",
+    "district": "OYAM",
+    "emisCode": "200",
+    "studentId": ""
+  },
+  {
+    "sn": 863,
+    "school": "ICEME GIRLS S.S",
+    "district": "OYAM",
+    "emisCode": "223",
+    "studentId": ""
+  },
+  {
+    "sn": 864,
+    "school": "ATAPARA S.S.S",
+    "district": "OYAM",
+    "emisCode": "194",
+    "studentId": ""
+  },
+  {
+    "sn": 865,
+    "school": "LORO S.S",
+    "district": "OYAM",
+    "emisCode": "233",
+    "studentId": ""
+  },
+  {
+    "sn": 866,
+    "school": "ACHOLI BUR SECONDARY SCHOOL",
+    "district": "PADER",
+    "emisCode": "178000",
+    "studentId": ""
+  },
+  {
+    "sn": 867,
+    "school": "ATANGA S.S",
+    "district": "PADER",
+    "emisCode": "4244",
+    "studentId": ""
+  },
+  {
+    "sn": 868,
+    "school": "ATANGA GIRLS S.S",
+    "district": "PADER",
+    "emisCode": "4250",
+    "studentId": ""
+  },
+  {
+    "sn": 869,
+    "school": "PAJULE S.S",
+    "district": "PADER",
+    "emisCode": "518001",
+    "studentId": ""
+  },
+  {
+    "sn": 870,
+    "school": "ACHOL-PII ARMY S.S",
+    "district": "PADER",
+    "emisCode": "518017",
+    "studentId": ""
+  },
+  {
+    "sn": 871,
+    "school": "LAGWAI SEED S.S",
+    "district": "PADER",
+    "emisCode": "518016",
+    "studentId": ""
+  },
+  {
+    "sn": 872,
+    "school": "PURANGA S.S",
+    "district": "PADER",
+    "emisCode": "4280",
+    "studentId": ""
+  },
+  {
+    "sn": 873,
+    "school": "RAINER MODERN SS",
+    "district": "PALLISA",
+    "emisCode": "398014",
+    "studentId": ""
+  },
+  {
+    "sn": 874,
+    "school": "BUTEBO SS",
+    "district": "PALLISA",
+    "emisCode": "11610",
+    "studentId": ""
+  },
+  {
+    "sn": 875,
+    "school": "KABWANGASI SS",
+    "district": "PALLISA",
+    "emisCode": "11627",
+    "studentId": ""
+  },
+  {
+    "sn": 876,
+    "school": "KAKORO HS",
+    "district": "PALLISA",
+    "emisCode": "11638",
+    "studentId": ""
+  },
+  {
+    "sn": 877,
+    "school": "KIBALE SS",
+    "district": "PALLISA",
+    "emisCode": "11651",
+    "studentId": ""
+  },
+  {
+    "sn": 878,
+    "school": "AGULE HIGH SCHOOL",
+    "district": "PALLISA",
+    "emisCode": "11702",
+    "studentId": ""
+  },
+  {
+    "sn": 879,
+    "school": "APOPONG SS",
+    "district": "PALLISA",
+    "emisCode": "398046",
+    "studentId": ""
+  },
+  {
+    "sn": 880,
+    "school": "GOGONYO SEED SS",
+    "district": "PALLISA",
+    "emisCode": "11722",
+    "studentId": ""
+  },
+  {
+    "sn": 881,
+    "school": "KAMEKE SS",
+    "district": "PALLISA",
+    "emisCode": "398023",
+    "studentId": ""
+  },
+  {
+    "sn": 882,
+    "school": "PALLISA SS",
+    "district": "PALLISA",
+    "emisCode": "11751",
+    "studentId": ""
+  },
+  {
+    "sn": 883,
+    "school": "KAMUGE HS",
+    "district": "PALLISA",
+    "emisCode": "11768",
+    "studentId": ""
+  },
+  {
+    "sn": 884,
+    "school": "ST JOHN MARY MUZEEYI'S BIGADA S S",
+    "district": "RAKAI",
+    "emisCode": "9905",
+    "studentId": ""
+  },
+  {
+    "sn": 885,
+    "school": "ST MARY'S S S SSANJE",
+    "district": "RAKAI",
+    "emisCode": "9930",
+    "studentId": ""
+  },
+  {
+    "sn": 886,
+    "school": "KABALE SANJE S S",
+    "district": "RAKAI",
+    "emisCode": "9929",
+    "studentId": ""
+  },
+  {
+    "sn": 887,
+    "school": "KYAKAGO S S S",
+    "district": "RAKAI",
+    "emisCode": "328020",
+    "studentId": ""
+  },
+  {
+    "sn": 888,
+    "school": "ST BERNARD MANYA S S S",
+    "district": "RAKAI",
+    "emisCode": "9948",
+    "studentId": ""
+  },
+  {
+    "sn": 889,
+    "school": "KIFAMBA COMP. SS",
+    "district": "RAKAI",
+    "emisCode": "328031",
+    "studentId": ""
+  },
+  {
+    "sn": 890,
+    "school": "HOLY FAMILY NAZARETH S S",
+    "district": "RAKAI",
+    "emisCode": "328003",
+    "studentId": ""
+  },
+  {
+    "sn": 891,
+    "school": "SSERINYA S S S",
+    "district": "RAKAI",
+    "emisCode": "9961",
+    "studentId": ""
+  },
+  {
+    "sn": 892,
+    "school": "KATEREERO S S S",
+    "district": "RAKAI",
+    "emisCode": "9962",
+    "studentId": ""
+  },
+  {
+    "sn": 893,
+    "school": "BUYAMBA S S S",
+    "district": "RAKAI",
+    "emisCode": "10043",
+    "studentId": ""
+  },
+  {
+    "sn": 894,
+    "school": "KIMULI S S S",
+    "district": "RAKAI",
+    "emisCode": "328004",
+    "studentId": ""
+  },
+  {
+    "sn": 895,
+    "school": "KIZIBA HIGH SCHOOL",
+    "district": "RAKAI",
+    "emisCode": "328005",
+    "studentId": ""
+  },
+  {
+    "sn": 896,
+    "school": "KIBAALE S S S",
+    "district": "RAKAI",
+    "emisCode": "9993",
+    "studentId": ""
+  },
+  {
+    "sn": 897,
+    "school": "KAKABAGYO",
+    "district": "RAKAI",
+    "emisCode": "328006",
+    "studentId": ""
+  },
+  {
+    "sn": 898,
+    "school": "KAKOMA S S S",
+    "district": "RAKAI",
+    "emisCode": "10025",
+    "studentId": ""
+  },
+  {
+    "sn": 899,
+    "school": "ST ADRIAN KASOZI S S",
+    "district": "RAKAI",
+    "emisCode": "10057",
+    "studentId": ""
+  },
+  {
+    "sn": 900,
+    "school": "ST RAPHAEL'S KABIRA S S S",
+    "district": "RAKAI",
+    "emisCode": "10066",
+    "studentId": ""
+  },
+  {
+    "sn": 901,
+    "school": "CHRIST THE KING S S KALISIZO",
+    "district": "RAKAI",
+    "emisCode": "10080",
+    "studentId": ""
+  },
+  {
+    "sn": 902,
+    "school": "MATALE C/U SEC SCHOOL",
+    "district": "RAKAI",
+    "emisCode": "10092",
+    "studentId": ""
+  },
+  {
+    "sn": 903,
+    "school": "KABUWOKO S S S",
+    "district": "RAKAI",
+    "emisCode": "10118",
+    "studentId": ""
+  },
+  {
+    "sn": 904,
+    "school": "KYOTERA CENTRAL S S",
+    "district": "RAKAI",
+    "emisCode": "10130",
+    "studentId": ""
+  },
+  {
+    "sn": 905,
+    "school": "ST HERMAN LWANKONI",
+    "district": "RAKAI",
+    "emisCode": "10152",
+    "studentId": ""
+  },
+  {
+    "sn": 906,
+    "school": "NAKASOGA",
+    "district": "RAKAI",
+    "emisCode": "10144",
+    "studentId": ""
+  },
+  {
+    "sn": 907,
+    "school": "NDEKYE S.S.S",
+    "district": "RUBIRIZI",
+    "emisCode": "925",
+    "studentId": ""
+  },
+  {
+    "sn": 908,
+    "school": "ST MICHAEL H.S RUGAZI",
+    "district": "RUBIRIZI",
+    "emisCode": "926",
+    "studentId": ""
+  },
+  {
+    "sn": 909,
+    "school": "KIRUGU S.S",
+    "district": "RUBIRIZI",
+    "emisCode": "907",
+    "studentId": ""
+  },
+  {
+    "sn": 910,
+    "school": "KYAMAKANDA S.S",
+    "district": "RUKUNGIRI",
+    "emisCode": "10283",
+    "studentId": ""
+  },
+  {
+    "sn": 911,
+    "school": "ST PAUL'S VOCATIONAL S.S BUYANJA",
+    "district": "RUKUNGIRI",
+    "emisCode": "338011",
+    "studentId": ""
+  },
+  {
+    "sn": 912,
+    "school": "NYABITEETE S.S",
+    "district": "RUKUNGIRI",
+    "emisCode": "10287",
+    "studentId": ""
+  },
+  {
+    "sn": 913,
+    "school": "BISHOP RUHINDI KEBISONI HIGH SCHOOL",
+    "district": "RUKUNGIRI",
+    "emisCode": "338026",
+    "studentId": ""
+  },
+  {
+    "sn": 914,
+    "school": "ST JEROME S.S NDAMA",
+    "district": "RUKUNGIRI",
+    "emisCode": "10315",
+    "studentId": ""
+  },
+  {
+    "sn": 915,
+    "school": "NYAKISHENYI HIGH SCH.",
+    "district": "RUKUNGIRI",
+    "emisCode": "10332",
+    "studentId": ""
+  },
+  {
+    "sn": 916,
+    "school": "ST MATHIAS NYAKISHENYI VOC.SCH.",
+    "district": "RUKUNGIRI",
+    "emisCode": "10325",
+    "studentId": ""
+  },
+  {
+    "sn": 917,
+    "school": "ST PETER'S S.S NYARUSHANJE",
+    "district": "RUKUNGIRI",
+    "emisCode": "10363",
+    "studentId": ""
+  },
+  {
+    "sn": 918,
+    "school": "RUBIRIZI S.S",
+    "district": "RUKUNGIRI",
+    "emisCode": "10368",
+    "studentId": ""
+  },
+  {
+    "sn": 919,
+    "school": "BWANGA S.S",
+    "district": "RUKUNGIRI",
+    "emisCode": "10357",
+    "studentId": ""
+  },
+  {
+    "sn": 920,
+    "school": "RUKUNGIRI VOC.S.S KARUKAATA",
+    "district": "RUKUNGIRI",
+    "emisCode": "10347",
+    "studentId": ""
+  },
+  {
+    "sn": 921,
+    "school": "BUGANGARI S.S",
+    "district": "RUKUNGIRI",
+    "emisCode": "10378",
+    "studentId": ""
+  },
+  {
+    "sn": 922,
+    "school": "ST WILLIAM'S S.S RWENGIRI",
+    "district": "RUKUNGIRI",
+    "emisCode": "338027",
+    "studentId": ""
+  },
+  {
+    "sn": 923,
+    "school": "KATURIKA S.S",
+    "district": "RUKUNGIRI",
+    "emisCode": "10393",
+    "studentId": ""
+  },
+  {
+    "sn": 924,
+    "school": "ST FRANCIS BUHUNGA H.S",
+    "district": "RUKUNGIRI",
+    "emisCode": "10381",
+    "studentId": ""
+  },
+  {
+    "sn": 925,
+    "school": "BWAMBARA S.S",
+    "district": "RUKUNGIRI",
+    "emisCode": "10409",
+    "studentId": ""
+  },
+  {
+    "sn": 926,
+    "school": "NYAKAGYEME S.S",
+    "district": "RUKUNGIRI",
+    "emisCode": "10429",
+    "studentId": ""
+  },
+  {
+    "sn": 927,
+    "school": "KASHENYI S.S",
+    "district": "RUKUNGIRI",
+    "emisCode": "10466",
+    "studentId": ""
+  },
+  {
+    "sn": 928,
+    "school": "RWABUKOBA S.S",
+    "district": "RUKUNGIRI",
+    "emisCode": "10454",
+    "studentId": ""
+  },
+  {
+    "sn": 929,
+    "school": "BISHOP ROBERT VOC SS RWAMAGAYA",
+    "district": "RUKUNGIRI",
+    "emisCode": "338007",
+    "studentId": ""
+  },
+  {
+    "sn": 930,
+    "school": "MAKOBORE H S KINYASANO",
+    "district": "RUKUNGIRI",
+    "emisCode": "10481",
+    "studentId": ""
+  },
+  {
+    "sn": 931,
+    "school": "IMMACULATE HEART NYAKIBAALE",
+    "district": "RUKUNGIRI",
+    "emisCode": "21821",
+    "studentId": ""
+  },
+  {
+    "sn": 932,
+    "school": "KINYASANO GIRLS HIGH",
+    "district": "RUKUNGIRI",
+    "emisCode": "21821",
+    "studentId": ""
+  },
+  {
+    "sn": 933,
+    "school": "KAGUNGA SEED S.S.S",
+    "district": "RUKUNGIRI MC",
+    "emisCode": "338028",
+    "studentId": ""
+  },
+  {
+    "sn": 934,
+    "school": "ST GERALDS NYAKIBALE",
+    "district": "RUKUNGIRI MC",
+    "emisCode": "10470",
+    "studentId": ""
+  },
+  {
+    "sn": 935,
+    "school": "LWEMIYAGA SS",
+    "district": "SEMBABULE",
+    "emisCode": "12688",
+    "studentId": ""
+  },
+  {
+    "sn": 936,
+    "school": "ST ANN'S SS NTUUSI",
+    "district": "SEMBABULE",
+    "emisCode": "12703",
+    "studentId": ""
+  },
+  {
+    "sn": 937,
+    "school": "KAWANDA PARENTS",
+    "district": "SEMBABULE",
+    "emisCode": "468020",
+    "studentId": ""
+  },
+  {
+    "sn": 938,
+    "school": "ST CHARLES LWANGA LWEBITAKULI",
+    "district": "SEMBABULE",
+    "emisCode": "12733",
+    "studentId": ""
+  },
+  {
+    "sn": 939,
+    "school": "MAWOGOLA HIGH S BUKULULA",
+    "district": "SEMBABULE",
+    "emisCode": "468025",
+    "studentId": ""
+  },
+  {
+    "sn": 940,
+    "school": "MATEETE COMPREHENSIVE SS",
+    "district": "SEMBABULE",
+    "emisCode": "468026",
+    "studentId": ""
+  },
+  {
+    "sn": 941,
+    "school": "SEMBABULE COU SS",
+    "district": "SEMBABULE",
+    "emisCode": "12805",
+    "studentId": ""
+  },
+  {
+    "sn": 942,
+    "school": "KADUNGULU .S",
+    "district": "SERERE",
+    "emisCode": "10586",
+    "studentId": ""
+  },
+  {
+    "sn": 943,
+    "school": "KAMOD S.S",
+    "district": "SERERE",
+    "emisCode": "10575",
+    "studentId": ""
+  },
+  {
+    "sn": 944,
+    "school": "ST ELIZABETH'S S.S.S KIDETOK",
+    "district": "SERERE",
+    "emisCode": "348014",
+    "studentId": ""
+  },
+  {
+    "sn": 945,
+    "school": "PIGIRE S.S",
+    "district": "SERERE",
+    "emisCode": "10595",
+    "studentId": ""
+  },
+  {
+    "sn": 946,
+    "school": "OJETENYANGA SEED S.S",
+    "district": "SERERE",
+    "emisCode": "348057",
+    "studentId": ""
+  },
+  {
+    "sn": 947,
+    "school": "KATETA HILL VIEW S.S",
+    "district": "SERERE",
+    "emisCode": "348059",
+    "studentId": ""
+  },
+  {
+    "sn": 948,
+    "school": "KYERE S.S",
+    "district": "SERERE",
+    "emisCode": "10633",
+    "studentId": ""
+  },
+  {
+    "sn": 949,
+    "school": "SERERE S.S",
+    "district": "SERERE",
+    "emisCode": "10652",
+    "studentId": ""
+  },
+  {
+    "sn": 950,
+    "school": "BUGONGI S.S",
+    "district": "SHEEMA",
+    "emisCode": "40440",
+    "studentId": ""
+  },
+  {
+    "sn": 951,
+    "school": "KABWOHE S.S",
+    "district": "SHEEMA",
+    "emisCode": "40468",
+    "studentId": ""
+  },
+  {
+    "sn": 952,
+    "school": "KIBINGO GIRLS S.S.S",
+    "district": "SHEEMA",
+    "emisCode": "58079",
+    "studentId": ""
+  },
+  {
+    "sn": 953,
+    "school": "ST JOHN'S NYABWINA",
+    "district": "SHEEMA",
+    "emisCode": "1240",
+    "studentId": ""
+  },
+  {
+    "sn": 954,
+    "school": "KITAGATA S.S.S",
+    "district": "SHEEMA",
+    "emisCode": "1275",
+    "studentId": ""
+  },
+  {
+    "sn": 955,
+    "school": "ST CHARLES LWANGA KASHEKURO",
+    "district": "SHEEMA",
+    "emisCode": "1239",
+    "studentId": ""
+  },
+  {
+    "sn": 956,
+    "school": "RWEIBAARE S.S.S",
+    "district": "SHEEMA",
+    "emisCode": "1288",
+    "studentId": ""
+  },
+  {
+    "sn": 957,
+    "school": "KYANGYENYI H.S",
+    "district": "SHEEMA",
+    "emisCode": "1281",
+    "studentId": ""
+  },
+  {
+    "sn": 958,
+    "school": "BUTSIBO S.S",
+    "district": "SHEEMA",
+    "emisCode": "1302",
+    "studentId": ""
+  },
+  {
+    "sn": 959,
+    "school": "BUDADIRI GIRLS SS",
+    "district": "SIRONKO",
+    "emisCode": "6254",
+    "studentId": ""
+  },
+  {
+    "sn": 960,
+    "school": "BUHUGU SS",
+    "district": "SIRONKO",
+    "emisCode": "6291",
+    "studentId": ""
+  },
+  {
+    "sn": 961,
+    "school": "BUMASIFA SEED SCHOOL",
+    "district": "SIRONKO",
+    "emisCode": "528020",
+    "studentId": ""
+  },
+  {
+    "sn": 962,
+    "school": "BUGAMBI SS",
+    "district": "SIRONKO",
+    "emisCode": "6312",
+    "studentId": ""
+  },
+  {
+    "sn": 963,
+    "school": "MASABA SSS",
+    "district": "SIRONKO",
+    "emisCode": "6246",
+    "studentId": ""
+  },
+  {
+    "sn": 964,
+    "school": "NAMBULU SSS",
+    "district": "SIRONKO",
+    "emisCode": "6259",
+    "studentId": ""
+  },
+  {
+    "sn": 965,
+    "school": "BUGUNZU SEED SCHOOL",
+    "district": "SIRONKO",
+    "emisCode": "528021",
+    "studentId": ""
+  },
+  {
+    "sn": 966,
+    "school": "NALUSALA SEED SECONDARY SCHOOL",
+    "district": "SIRONKO",
+    "emisCode": "540019",
+    "studentId": ""
+  },
+  {
+    "sn": 967,
+    "school": "SIRONKO HIGH SCHOOL",
+    "district": "SIRONKO",
+    "emisCode": "6277",
+    "studentId": ""
+  },
+  {
+    "sn": 968,
+    "school": "BUGOBBIRO SS",
+    "district": "SIRONKO",
+    "emisCode": "248004",
+    "studentId": ""
+  },
+  {
+    "sn": 969,
+    "school": "TESO COLLEGE ALOET",
+    "district": "SOROTI",
+    "emisCode": "10731",
+    "studentId": ""
+  },
+  {
+    "sn": 970,
+    "school": "GWERI S.S",
+    "district": "SOROTI",
+    "emisCode": "348005",
+    "studentId": ""
+  },
+  {
+    "sn": 971,
+    "school": "TUBUR S.S",
+    "district": "SOROTI",
+    "emisCode": "348058",
+    "studentId": ""
+  },
+  {
+    "sn": 972,
+    "school": "SOROTI SS",
+    "district": "SOROTI MC",
+    "emisCode": "10706",
+    "studentId": ""
+  },
+  {
+    "sn": 973,
+    "school": "ST MARY'S GIRLS S.S MADERA",
+    "district": "SOROTI MC",
+    "emisCode": "10715",
+    "studentId": ""
+  },
+  {
+    "sn": 974,
+    "school": "ST FRANCIS S.S FOR THE BLIND",
+    "district": "SOROTI MC",
+    "emisCode": "10714",
+    "studentId": ""
+  },
+  {
+    "sn": 975,
+    "school": "ASINGE SSS",
+    "district": "TORORO",
+    "emisCode": "10955",
+    "studentId": ""
+  },
+  {
+    "sn": 976,
+    "school": "MERIKIT SSS",
+    "district": "TORORO",
+    "emisCode": "358155",
+    "studentId": ""
+  },
+  {
+    "sn": 977,
+    "school": "KIDOKO SS",
+    "district": "TORORO",
+    "emisCode": "10964",
+    "studentId": ""
+  },
+  {
+    "sn": 978,
+    "school": "ATIRI SS",
+    "district": "TORORO",
+    "emisCode": "10983",
+    "studentId": ""
+  },
+  {
+    "sn": 979,
+    "school": "BUKEDI SEEDSS",
+    "district": "TORORO",
+    "emisCode": "358164",
+    "studentId": ""
+  },
+  {
+    "sn": 980,
+    "school": "ST MARY ASSUMPTA MELLA SS",
+    "district": "TORORO",
+    "emisCode": "",
+    "studentId": ""
+  },
+  {
+    "sn": 981,
+    "school": "ST PETERS COLLEGE TORORO",
+    "district": "TORORO",
+    "emisCode": "10840",
+    "studentId": ""
+  },
+  {
+    "sn": 982,
+    "school": "MANJASI H S",
+    "district": "TORORO",
+    "emisCode": "21927",
+    "studentId": ""
+  },
+  {
+    "sn": 983,
+    "school": "TORORO GIRLS",
+    "district": "TORORO",
+    "emisCode": "21929",
+    "studentId": ""
+  },
+  {
+    "sn": 984,
+    "school": "ROCK HIGH",
+    "district": "TORORO",
+    "emisCode": "21921",
+    "studentId": ""
+  },
+  {
+    "sn": 985,
+    "school": "KIREWA SS",
+    "district": "TORORO",
+    "emisCode": "10860",
+    "studentId": ""
+  },
+  {
+    "sn": 986,
+    "school": "KISOKO HIGH",
+    "district": "TORORO",
+    "emisCode": "21960",
+    "studentId": ""
+  },
+  {
+    "sn": 987,
+    "school": "RAINER H.S",
+    "district": "TORORO",
+    "emisCode": "10848",
+    "studentId": ""
+  },
+  {
+    "sn": 988,
+    "school": "MULANDA SS",
+    "district": "TORORO",
+    "emisCode": "",
+    "studentId": ""
+  },
+  {
+    "sn": 989,
+    "school": "JAMES OCHOLA MEM SS",
+    "district": "TORORO",
+    "emisCode": "10899",
+    "studentId": ""
+  },
+  {
+    "sn": 990,
+    "school": "KIYEYI HIGH SCH",
+    "district": "TORORO",
+    "emisCode": "340484",
+    "studentId": ""
+  },
+  {
+    "sn": 991,
+    "school": "MAHANGA SS",
+    "district": "TORORO",
+    "emisCode": "10911",
+    "studentId": ""
+  },
+  {
+    "sn": 992,
+    "school": "PAYA SS",
+    "district": "TORORO",
+    "emisCode": "10922",
+    "studentId": ""
+  },
+  {
+    "sn": 993,
+    "school": "RUBONGI SS",
+    "district": "TORORO",
+    "emisCode": "10938",
+    "studentId": ""
+  },
+  {
+    "sn": 994,
+    "school": "RUBONGI ARMY SS",
+    "district": "TORORO",
+    "emisCode": "3915",
+    "studentId": ""
+  },
+  {
+    "sn": 995,
+    "school": "KATEREMA SS",
+    "district": "TORORO",
+    "emisCode": "10945",
+    "studentId": ""
+  },
+  {
+    "sn": 996,
+    "school": "AGGREY MEMORIAL SS",
+    "district": "WAKISO",
+    "emisCode": "8139",
+    "studentId": ""
+  },
+  {
+    "sn": 997,
+    "school": "BALIBASEKA SS",
+    "district": "WAKISO",
+    "emisCode": "538116",
+    "studentId": ""
+  },
+  {
+    "sn": 998,
+    "school": "BUSSI SEED SS",
+    "district": "WAKISO",
+    "emisCode": "7517",
+    "studentId": ""
+  },
+  {
+    "sn": 999,
+    "school": "BUWAMBO SEED SECONDARY SCHOOL",
+    "district": "WAKISO",
+    "emisCode": "55154",
+    "studentId": ""
+  },
+  {
+    "sn": 1000,
+    "school": "ENTEBBE S.S.S.",
+    "district": "WAKISO",
+    "emisCode": "22672",
+    "studentId": ""
+  },
+  {
+    "sn": 1001,
+    "school": "GAYAZA HIGH SCH",
+    "district": "WAKISO",
+    "emisCode": "22935",
+    "studentId": ""
+  },
+  {
+    "sn": 1002,
+    "school": "JJUNGO SSS",
+    "district": "WAKISO",
+    "emisCode": "7523",
+    "studentId": ""
+  },
+  {
+    "sn": 1003,
+    "school": "KASENGEJJE SS",
+    "district": "WAKISO",
+    "emisCode": "7749",
+    "studentId": ""
+  },
+  {
+    "sn": 1004,
+    "school": "KINGS COLL BUDDO",
+    "district": "WAKISO",
+    "emisCode": "7624",
+    "studentId": ""
+  },
+  {
+    "sn": 1005,
+    "school": "KIRA SS",
+    "district": "WAKISO",
+    "emisCode": "8032",
+    "studentId": ""
+  },
+  {
+    "sn": 1006,
+    "school": "KIRINYA COU SS",
+    "district": "WAKISO",
+    "emisCode": "550153",
+    "studentId": ""
+  },
+  {
+    "sn": 1007,
+    "school": "KITALA SS",
+    "district": "WAKISO",
+    "emisCode": "538209",
+    "studentId": ""
+  },
+  {
+    "sn": 1008,
+    "school": "KITENDE SSS",
+    "district": "WAKISO",
+    "emisCode": "7693",
+    "studentId": ""
+  },
+  {
+    "sn": 1009,
+    "school": "LUBUGUMU JAMIA HIGH SCHOOL",
+    "district": "WAKISO",
+    "emisCode": "528201",
+    "studentId": ""
+  },
+  {
+    "sn": 1010,
+    "school": "MASULITA SSS",
+    "district": "WAKISO",
+    "emisCode": "7586",
+    "studentId": ""
+  },
+  {
+    "sn": 1011,
+    "school": "MENDE KALEMA MEMORIAL SSS",
+    "district": "WAKISO",
+    "emisCode": "7782",
+    "studentId": ""
+  },
+  {
+    "sn": 1012,
+    "school": "MMANZE SSS",
+    "district": "WAKISO",
+    "emisCode": "7587",
+    "studentId": ""
+  },
+  {
+    "sn": 1013,
+    "school": "MWEREERWE SS",
+    "district": "WAKISO",
+    "emisCode": "7998",
+    "studentId": ""
+  },
+  {
+    "sn": 1014,
+    "school": "NAGGULU SEED SS",
+    "district": "WAKISO",
+    "emisCode": "550140",
+    "studentId": ""
+  },
+  {
+    "sn": 1015,
+    "school": "NAMPUNGE COMMUNITY HIGH SCHOOL",
+    "district": "WAKISO",
+    "emisCode": "7501",
+    "studentId": ""
+  },
+  {
+    "sn": 1016,
+    "school": "NSANGI SECONDARY SCHOOL",
+    "district": "WAKISO",
+    "emisCode": "7687",
+    "studentId": ""
+  },
+  {
+    "sn": 1017,
+    "school": "OUR LADY OF COUNSEL GAYAZA",
+    "district": "WAKISO",
+    "emisCode": "8224",
+    "studentId": ""
+  },
+  {
+    "sn": 1018,
+    "school": "SAM IGA MEMORIAL COLLEGE",
+    "district": "WAKISO",
+    "emisCode": "8177",
+    "studentId": ""
+  },
+  {
+    "sn": 1019,
+    "school": "ST EDWARDS COLLEGE GALAMBA",
+    "district": "WAKISO",
+    "emisCode": "538153",
+    "studentId": ""
+  },
+  {
+    "sn": 1020,
+    "school": "ST MARY'S COLLEGE KISUBI",
+    "district": "WAKISO",
+    "emisCode": "22707",
+    "studentId": ""
+  },
+  {
+    "sn": 1021,
+    "school": "TRINITY COLLEGE NABBINGO",
+    "district": "WAKISO",
+    "emisCode": "22748",
+    "studentId": ""
+  },
+  {
+    "sn": 1022,
+    "school": "WAKISO SS FOR THE DEAF",
+    "district": "WAKISO",
+    "emisCode": "7506",
+    "studentId": ""
+  },
+  {
+    "sn": 1023,
+    "school": "WAMPEEWO NTAKKE SSS",
+    "district": "WAKISO",
+    "emisCode": "8265",
+    "studentId": ""
+  },
+  {
+    "sn": 1024,
+    "school": "ROMOGI SEED S.S",
+    "district": "YUMBE",
+    "emisCode": "548015",
+    "studentId": ""
+  },
+  {
+    "sn": 1025,
+    "school": "KURU S.S",
+    "district": "YUMBE",
+    "emisCode": "310",
+    "studentId": ""
+  },
+  {
+    "sn": 1026,
+    "school": "ODRAVU S.S",
+    "district": "YUMBE",
+    "emisCode": "38002",
+    "studentId": ""
+  },
+  {
+    "sn": 1027,
+    "school": "ARINGA S.S",
+    "district": "YUMBE",
+    "emisCode": "349",
+    "studentId": ""
+  },
+  {
+    "sn": 1028,
+    "school": "YUMBE S.S",
+    "district": "YUMBE",
+    "emisCode": "350",
+    "studentId": ""
+  },
+  {
+    "sn": 1029,
+    "school": "PAKADHA SEED SS",
+    "district": "ZOMBO",
+    "emisCode": "318124",
+    "studentId": ""
+  },
+  {
+    "sn": 1030,
+    "school": "JANGOKORO SEED SS",
+    "district": "ZOMBO",
+    "emisCode": "300258",
+    "studentId": ""
+  },
+  {
+    "sn": 1031,
+    "school": "WARR GIRLS S. S.S",
+    "district": "ZOMBO",
+    "emisCode": "9747",
+    "studentId": ""
+  },
+  {
+    "sn": 1032,
+    "school": "ALUKA SSS",
+    "district": "ZOMBO",
+    "emisCode": "9717",
+    "studentId": ""
+  },
+  {
+    "sn": 1033,
+    "school": "ZEU SEC SCH",
+    "district": "ZOMBO",
+    "emisCode": "9787",
+    "studentId": ""
+  }
+]
